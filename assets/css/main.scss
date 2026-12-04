@@ -1196,3 +1196,103 @@ html body .masthead svg {
     margin: 0 auto;
   }
 }
+
+/* IMRL People page — append to assets/css/main.scss */
+.imrl-team {
+  --team-heading: var(--imrl-dark, #002754);
+  --team-link: var(--imrl-primary, #005493);
+  --team-muted: var(--imrl-muted, #64748b);
+  --team-border: var(--imrl-border, #d8e0e8);
+  --team-surface: var(--imrl-surface, #f4f7fa);
+}
+.imrl-team .imrl-team-intro { max-width: 78ch; margin: 0 0 1.5rem; }
+.imrl-team .imrl-team-section { margin: 2.5rem 0 3rem; }
+.imrl-team .imrl-team-section > h2 {
+  color: var(--team-heading);
+  border-bottom: 2px solid var(--team-link);
+  padding-bottom: .55rem;
+  margin: 0 0 1.5rem;
+}
+.imrl-team .imrl-team-pi {
+  display: grid;
+  grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+}
+.imrl-team .imrl-team-portrait {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 6px;
+  background: var(--team-surface);
+  border: 1px solid var(--team-border);
+}
+.imrl-team .imrl-team-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  object-position: center 35%;
+  border-radius: 0;
+  margin: 0;
+}
+.imrl-team .imrl-team-initials {
+  color: var(--team-link);
+  font-weight: 600;
+  font-size: 2rem;
+  letter-spacing: .04em;
+}
+.imrl-team .imrl-team-pi-info h3 {
+  color: var(--team-link);
+  margin: 0 0 .4rem;
+  font-size: 1.65rem;
+}
+.imrl-team .imrl-team-pi-info p { margin: 0 0 .85rem; }
+.imrl-team .imrl-team-pi-info .imrl-team-appointment { margin: 0 0 .35rem; }
+.imrl-team .imrl-team-pi-info .imrl-team-appointment + p:not(.imrl-team-appointment) { margin-top: 1rem; }
+.imrl-team .imrl-team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2rem 1.25rem;
+  align-items: start;
+}
+.imrl-team .imrl-team-member { min-width: 0; text-align: center; }
+.imrl-team .imrl-team-member .imrl-team-portrait { max-width: 180px; margin: 0 auto .85rem; }
+.imrl-team .imrl-team-member h3 {
+  color: var(--team-link);
+  font-size: 1.05rem;
+  line-height: 1.35;
+  margin: 0 0 .3rem;
+  overflow-wrap: anywhere;
+}
+.imrl-team .imrl-team-role { color: var(--team-heading); font-weight: 600; }
+.imrl-team .imrl-team-member p { font-size: .86rem; line-height: 1.5; margin: 0 0 .4rem; overflow-wrap: anywhere; }
+.imrl-team .imrl-team-background,
+.imrl-team .imrl-team-period { color: var(--team-muted); }
+.imrl-team .imrl-team-topic { font-weight: 500; }
+.imrl-team .imrl-team-grid--alumni { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.8rem 1rem; }
+.imrl-team .imrl-team-grid--alumni .imrl-team-portrait { max-width: 120px; }
+.imrl-team .imrl-team-grid--alumni .imrl-team-initials { font-size: 1.45rem; }
+.imrl-team .imrl-team-grid--alumni h3 { font-size: .95rem; }
+.imrl-team .imrl-team-grid--alumni p { font-size: .8rem; }
+.imrl-team .imrl-team-links { display: flex; flex-wrap: wrap; gap: .35rem 1rem; }
+.imrl-team .imrl-team-member .imrl-team-links { justify-content: center; }
+.imrl-team .imrl-team-links a,
+.imrl-team .imrl-team-profile { color: var(--team-link); font-size: .85rem; text-decoration: underline; text-underline-offset: 3px; }
+.imrl-team .imrl-team-profile { display: inline-block; margin-top: .35rem; }
+.imrl-team .imrl-team-join h2 { color: #fff; border: 0; padding: 0; margin-top: 0; }
+.imrl-team .imrl-team-join .imrl-btn,
+.imrl-team .imrl-team-join .imrl-btn-outline { margin: .4rem .5rem .4rem 0; }
+@media (max-width: 1000px) {
+  .imrl-team .imrl-team-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .imrl-team .imrl-team-grid--alumni { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .imrl-team .imrl-team-pi { grid-template-columns: 1fr; gap: 1.25rem; }
+  .imrl-team .imrl-team-pi > .imrl-team-portrait { max-width: 220px; }
+  .imrl-team .imrl-team-grid,
+  .imrl-team .imrl-team-grid--alumni { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem .8rem; }
+}

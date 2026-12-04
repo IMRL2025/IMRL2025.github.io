@@ -11,7 +11,11 @@ main:
   - title: "Research"
     url: /research/
 
+  - title: "People"
+    url: /people/
 
-    
-  - title: "Our People"
-    url: /portfolio/
+  - title: "Facilities"
+    url: /facilities/
+
+#  - title: "Publications"
+#    url: /publications/

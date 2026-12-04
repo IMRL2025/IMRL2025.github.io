@@ -9,7 +9,6 @@ classes: wide
 
 <div class="imrl-research-page" markdown="0">
   <section class="imrl-section-dark imrl-research-intro" aria-label="Research vision">
-    <p class="imrl-research-eyebrow">OUR RESEARCH VISION</p>
     <h2>Intelligence for the Physical World</h2>
     <p>Our research connects artificial intelligence with the principles of mechanics, system dynamics, and control to develop intelligent machines that can understand, reason about, interact with, and act in the physical world.</p>
     <p>We investigate how physical constraints, environmental uncertainty, and human behaviour shape autonomous decision-making and robotic performance. Our goal is to develop transferable methods for safe, reliable, and adaptable autonomy across robotic platforms.</p>
@@ -29,7 +28,7 @@ classes: wide
         <p class="imrl-research-question">How can intelligent machines understand and reason about the physical world?</p>
         <p>Investigating physics-grounded intelligence that integrates multimodal perception, system dynamics, predictive modelling, and AI-based reasoning to enable physically feasible and safety-aware decision-making.</p>
         <ul>
-          <li>Vision–Dynamics–Language (VDL) and Vision–Dynamics–Action (VDA)</li>
+          <li>Vision-Dynamics-Language (VDL) and Vision-Dynamics-Action (VDA)</li>
           <li>Physics-grounded world models</li>
           <li>Multimodal perception and sensor fusion</li>
           <li>Risk-aware reasoning and prediction</li>
@@ -54,9 +53,9 @@ classes: wide
         <p>Studying how intelligent systems interpret human behaviour, communicate uncertainty, and adapt decisions to support safe, effective, and trustworthy human–robot collaboration.</p>
         <ul>
           <li>Human behaviour and intention modelling</li>
-          <li>Human–AI trust and uncertainty communication</li>
+          <li>Human-AI trust and uncertainty communication</li>
           <li>Interaction-aware decision-making</li>
-          <li>Intelligent human–machine interfaces</li>
+          <li>Intelligent human-machine interfaces</li>
         </ul>
       </article>
       <article class="imrl-card">

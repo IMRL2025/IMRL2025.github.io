@@ -41,7 +41,7 @@ redirect_from:
   </section>
 
   {% assign groups = 'graduate|undergraduate|research_staff|visiting_scholars|alumni' | split: '|' %}
-  {% assign headings = 'Graduate Researchers|Undergraduate Researchers|Research Staff|Visiting Scholars|Alumni' | split: '|' %}
+  {% assign headings = 'Graduate Students|Undergraduate Students|Research Staff|Visiting Scholars|Alumni' | split: '|' %}
   {% for group in groups %}
     {% assign members = site.data.people[group] %}
     {% if members and members.size > 0 %}
@@ -93,7 +93,7 @@ redirect_from:
 
   <section class="imrl-section-dark imrl-team-join">
     <h2>Join Our Team</h2>
-    <p>We welcome motivated researchers from diverse academic backgrounds to advance the future of Physical AI and robotics.</p>
+    <p>We welcome motivated researchers from diverse academic backgrounds to advance the future of Physical AI.</p>
     <a class="imrl-btn" href="{{ '/' | relative_url }}">Explore Research Opportunities &rarr;</a>
     <a class="imrl-btn-outline" href="mailto:yukun.lu@unb.ca">Contact Us</a>
   </section>

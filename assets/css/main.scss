@@ -931,70 +931,63 @@ html[data-theme="dark"] .archive thead {
 }
 
 /* ==========================================================
-   19. Masthead Colour Fix
+   19. IMRL Masthead — Theme Variable Override
    ========================================================== */
 
-.masthead {
-  background: #002754 !important;
+html body .masthead {
+  --global-bg-color: #002754;
+  --global-masthead-link-color: #FFFFFF;
+  --global-masthead-link-color-hover: #BEE7F9;
+  --global-base-color: #002754;
+  --global-border-color: #F5AA1C;
+  --global-text-color: #FFFFFF;
+
+  background-color: #002754 !important;
   border-bottom: 3px solid #F5AA1C;
+  color: #FFFFFF;
 }
 
-.masthead__inner-wrap,
-.masthead__menu,
-.greedy-nav,
-.greedy-nav .visible-links,
-.greedy-nav .visible-links li,
-.masthead__menu-item {
-  background: transparent !important;
+html body .masthead .masthead__inner-wrap,
+html body .masthead .masthead__menu,
+html body .masthead #site-nav,
+html body .masthead .visible-links,
+html body .masthead .masthead__menu-item {
+  background-color: #002754 !important;
+  background-image: none !important;
 }
 
-/* Navigation text */
-
-.masthead a,
-.masthead a:visited,
-.greedy-nav a,
-.greedy-nav a:visited {
+html body .masthead a,
+html body .masthead a:visited {
   color: #FFFFFF !important;
-  background: transparent !important;
+  background-color: transparent !important;
 }
 
-.masthead a:hover,
-.greedy-nav a:hover {
+html body .masthead a:hover {
   color: #BEE7F9 !important;
 }
 
-/* Navigation underline */
-
-.greedy-nav .visible-links a::before {
-  background: #F5AA1C !important;
-}
-
-/* Mobile menu */
-
-.greedy-nav .hidden-links {
-  background: #002754 !important;
+html body .masthead .hidden-links {
+  background-color: #002754 !important;
   border: 1px solid #345475;
 }
 
-.greedy-nav .hidden-links li {
-  background: transparent !important;
+html body .masthead .hidden-links::after {
+  border-bottom-color: #002754;
 }
 
-.greedy-nav button {
-  background: transparent !important;
+html body .masthead button {
+  background-color: #002754 !important;
   color: #FFFFFF !important;
 }
 
-.navicon,
-.navicon::before,
-.navicon::after {
-  background: #FFFFFF !important;
+html body .masthead .navicon,
+html body .masthead .navicon::before,
+html body .masthead .navicon::after {
+  background-color: #FFFFFF !important;
 }
 
-/* Theme switch */
-
-.masthead i,
-.masthead svg {
+html body .masthead i,
+html body .masthead svg {
   color: #FFFFFF !important;
 }
 
@@ -1003,13 +996,8 @@ html[data-theme="dark"] .archive thead {
   padding-bottom: 0.6rem;
 }
 
-.greedy-nav {
+#site-nav {
   min-height: 50px;
-}
-
-.greedy-nav .visible-links a {
-  margin-left: 1rem;
-  margin-right: 1rem;
 }
 
 .masthead__menu-item--lg a {

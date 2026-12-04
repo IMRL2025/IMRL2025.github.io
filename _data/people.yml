@@ -9,7 +9,7 @@ principal_investigator:
     - "Assistant Professor, Department of Mechanical Engineering, University of New Brunswick"
     - "Adjunct Assistant Professor, University of Waterloo"
 #  bio: "Dr. Lu received her PhD in Mechanical and Mechatronics Engineering from the University of Waterloo in 2023 and subsequently conducted postdoctoral research at its Mechatronic Vehicle Systems Lab. She founded IMRL in July 2025."
-#  research_topic: "Physical AI, robotic systems, dynamics and control, human–robot interaction, and cooperative autonomy."
+  research_topic: "Autonomous driving, vehicle dynamics and control, human-machine collaboration."
   links:
     - label: "Faculty Profile"
       url: "https://www.unb.ca/faculty-staff/directory/engineering-mechanical/lu-yukun.html"

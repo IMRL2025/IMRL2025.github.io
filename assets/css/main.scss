@@ -1296,3 +1296,52 @@ html body .masthead svg {
   .imrl-team .imrl-team-grid,
   .imrl-team .imrl-team-grid--alumni { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem .8rem; }
 }
+
+/* Light Blue Highlight Section */
+
+.imrl-section-light {
+  background-color: #EAF2F8;
+  color: var(--imrl-text);
+  padding: 2.5rem;
+  margin: 2.5rem 0;
+  border-radius: 8px;
+}
+
+.archive .imrl-section-light h2,
+.page__content .imrl-section-light h2 {
+  color: #002754;
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-top: 0;
+}
+
+.imrl-section-light h3 {
+  color: #002754;
+  margin-top: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.imrl-section-light p {
+  color: var(--imrl-text);
+  font-size: 0.95rem;
+  line-height: 1.7;
+}
+
+.imrl-section-light p:last-child {
+  margin-bottom: 0;
+}
+
+@media screen and (max-width: 600px) {
+  .imrl-section-light {
+    padding: 1.5rem;
+  }
+}
+
+html[data-theme="dark"] .imrl-section-light {
+  background-color: var(--imrl-surface);
+}
+
+html[data-theme="dark"] .imrl-section-light h2,
+html[data-theme="dark"] .imrl-section-light h3 {
+  color: var(--imrl-dark);
+}

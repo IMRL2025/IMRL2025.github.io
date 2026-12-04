@@ -14,7 +14,7 @@ redirect_from:
 <div style="text-align: center; margin-bottom: 30px;">
   <img src="/images/logo.png"
        alt="Intelligent Mobility and Robotics Lab"
-       style="width: 100%; border-radius: 6px;">
+       style="width: 60%; border-radius: 6px;">
   
   <h1 style="font-size: 2em; margin-top: 25px; margin-bottom: 10px;">
     Grounding Intelligence in the Physical World.

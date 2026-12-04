@@ -12,7 +12,7 @@ redirect_from:
 <!-- ==================== Hero Banner ==================== -->
 
 <div style="text-align: center; margin-bottom: 30px;">
-  <img src="/images/IMRL_main_banner.jpg"
+  <img src="/images/logo.png"
        alt="Intelligent Mobility and Robotics Lab"
        style="width: 100%; border-radius: 6px;">
   

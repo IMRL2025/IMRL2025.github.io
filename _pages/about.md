@@ -2,70 +2,125 @@
 layout: archive
 permalink: /
 title: ""
-description: Research in autonomous vehicles, robotic mobility, and intelligent systems.
-author_profile: true
+description: Physical AI, robotics, system dynamics, intelligent control, and human-centred autonomy.
+author_profile: false
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-<p align="center">
-  <img src="/images/IMRL_main_banner.jpg" alt="IMRL_main_page" width="100%">
-  <br>
-</p>
+<!-- ==================== Hero Banner ==================== -->
 
-**The Intelligent Mobility and Robotics Lab (IMRL), founded by [Dr. Yukun Lu](https://www.unb.ca/faculty-staff/directory/engineering-mechanical/lu-yukun.html), is dedicated to advancing intelligent systems that enhance human well-being, accelerate technological innovation for industry, and serve the broader STEM community.**
+<div style="text-align: center; margin-bottom: 30px;">
+  <img src="/images/IMRL_main_banner.jpg"
+       alt="Intelligent Mobility and Robotics Lab"
+       style="width: 100%; border-radius: 6px;">
+  
+  <h1 style="font-size: 2em; margin-top: 25px; margin-bottom: 10px;">
+    Grounding Intelligence in the Physical World.
+  </h1>
+</div>
 
-[Dr. Yukun Lu](https://www.unb.ca/faculty-staff/directory/engineering-mechanical/lu-yukun.html) joined the [Department of Mechanical Engineering](https://www.unb.ca/fredericton/engineering/depts/mechanical/index.html) at the [University of New Brunswick](https://www.unb.ca/) (UNB) as an Assistant Professor in July 2025, where she founded the Intelligent Mobility and Robotics Lab (IMRL). She also holds an appointment as an [Adjunct Assistant Professor](https://uwaterloo.ca/mechanical-mechatronics-engineering/contacts/yukun-lu) at the [University of Waterloo](https://uwaterloo.ca/) and serves as the Faculty Advisor for the [UNB Formula Racing Team](https://www.unbracing.com/). She earned her Ph.D. in [Mechanical and Mechatronics Engineering](https://uwaterloo.ca/mechanical-mechatronics-engineering/) from the University of Waterloo in 2023, where she continued as a Postdoctoral Researcher at the [Mechatronic Vehicle Systems Lab](https://uwaterloo.ca/mechatronic-vehicle-systems-lab/). She holds a B.Eng. in Vehicle Engineering with a minor in Business Administration, completed in 2018. Her background and future research interests include ground vehicle corner modules, intelligent robotic mobility, human-machine interaction, data-driven learning-based control strategies, vehicle dynamics and control, etc.
+<!-- ==================== About IMRL ==================== -->
 
-
-
-News
-======
-💰 April 10, 2026, Our lab is grateful to receive support from the Harrison McCain Foundation Young Scholars Award for the project “CurveGuard: A Physics-Informed Predictive Speed and Braking Advisory System for Heavy Trucks”.
-
-💰 April 02, 2026, Our lab is grateful to receive support from the University Research Fund for the project “Truck-Navigator: a safety and passability mapping system for human-centric driving assistance”.
-
-💰 April 01, 2026, [NSERC](https://nserc-crsng.canada.ca/en/funding-opportunity/discovery-grants-individual-program): Our lab is grateful to receive support from NSERC Discovery Grant for the program “Toward Smart Forestry: Human-Led Platooning with Autonomous Trailers”.
-
-💰 December 12, 2025, [ResearchNB](https://researchnb.ca/): Our lab is grateful to receive support from ResearchNB’s Academic Startup Fund for the project “Toward Smart Forestry: Semi-Autonomous Platooning Transportation”.
-
-🎉 November 14, 2025, Springboard Atlantic: [UNB researcher explores autonomous truck technologies to tackle driver shortage in forestry](https://springboardatlantic.ca/unb-researcher-explores-autonomous-truck-technologies-to-tackle-driver-shortage-in-forestry/)
-
-🎉 November 12, 2025, UNB News: [UNB researcher explores human-in-the-loop autonomous truck technology to solve labour gaps in New Brunswick's forestry sector](https://blogs.unb.ca/newsroom/2025/11/yukun-lu.php)
-<p align="center">
-  <img src="/images/camera.png" alt="News Nov 12" width="90%">
-  <br>
-</p>
-
-🎉 November 11, 2025, Elsevier: [Control Engineering Practice 2025 ECAB Best Paper Award](https://www.sciencedirect.com/journal/control-engineering-practice/about/news/control-engineering-practice-2025-ecab-best-paper-award)
-<p align="center">
-  <img src="/images/CEP 2025 ECAB Best Paper Award.png" alt="News Nov 11" width="60%">
-  <br>
-</p>
-
-
-Open Positions
-======
-Please send your CV and research interest to yukun.lu@unb.ca
-
-1. [MScE and PhD](https://www.unb.ca/gradstudies/programs/mechanical.html): We welcome applications from students with backgrounds in Mechanical & Mechatronics, Electrical Engineering, or Computer Science who are interested in pursuing graduate studies.
-1. Postdoctoral Fellow and Visiting Scholar: Candidates with expertise in intelligent mobility, truck platooning, autonomous driving, and tracked vehicles are welcome to apply. 
-1. Research Assistant: Proficient in Python and ROS 2 Humble for robotic platform development and integration.
-
-**Female candidates are strongly encouraged to apply!**
+The **Intelligent Mobility and Robotics Lab (IMRL)** advances research in Physical AI, robotics, and human-centred autonomy by integrating artificial intelligence, system dynamics, perception, decision-making, and control. Our mission is to enable intelligent machines to understand the physical world, reason under uncertainty, interact effectively with humans, and perform safe and reliable actions in complex real-world environments.
 
 
 
+<!-- ==================== Join Our Lab ==================== -->
 
-<!--
-Collaboration & Acknowledgement
-======
-We actively collaborate with leading institutions worldwide, including: [University of Waterloo](https://uwaterloo.ca/mechanical-mechatronics-engineering/profile/akhajepo), [University of Alberta](https://apps.ualberta.ca/directory/person/ehashemi), [University of Ottawa](https://uniweb.uottawa.ca/view/profile/members/5853), [University of Michigan](https://umdearborn.edu/people-um-dearborn/xin-xia), [University of Hong Kong](https://www.dase.hku.hk/people/c-sun), etc.
--->
+<div style="background: #17334b; color: white; padding: 30px; border-radius: 8px; margin: 40px 0;">
+
+  <h2 style="color: white; border-bottom: none; margin-top: 0;">
+    Join Our Lab
+  </h2>
+
+  <p>
+    We welcome motivated researchers who are passionate about understanding the physical world and developing intelligent robotic systems that can operate safely and effectively within it.   
+  </p>
+
+  <p style="font-size: 0.9em;">
+    We are committed to fostering an inclusive and collaborative research environment. Women and individuals from underrepresented groups in engineering and STEM are particularly encouraged to apply.
+  </p>
+
+  <h3 style="color: white;">Graduate Researchers (MScE and PhD)</h3>
+
+  <p style="font-size: 0.9em;">
+    Prospective students with backgrounds in mechanical engineering, mechatronics, electrical and computer engineering, robotics, computer science, or related disciplines are encouraged to apply.
+  </p>
+
+  <h3 style="color: white;">Postdoctoral Fellows and Visiting Scholars</h3>
+
+  <p style="font-size: 0.9em;">
+    We welcome researchers interested in Physical AI, robotic systems, system dynamics and control, and cooperative autonomy.
+  </p>
+
+  <h3 style="color: white;">Undergraduate Research Assistants</h3>
+
+  <p style="font-size: 0.9em;">
+    Research opportunities may involve robotic platform development, ROS 2, Python, computer vision, machine learning, embedded systems, and experimental testing.
+  </p>
+</div>
 
 
-<div style="max-width: 850px; margin: 0 auto; text-align: center;">
-  <!-- ClustrMaps embed script -->
-  <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=ehCgZ2wvmxoAOJJjRVAfeO_x2ngmSIHoTpTIfRugkaw&cl=ffffff&w=a"></script>
+
+
+
+
+
+## Latest News
+
+**April 10, 2026 | Research Funding**
+
+IMRL receives support from the Harrison McCain Foundation Young Scholars Award for the project *“CurveGuard: A Physics-Informed Predictive Speed and Braking Advisory System for Heavy Trucks.”*
+
+---
+
+**April 2, 2026 | Research Funding**
+
+IMRL receives support from the University Research Fund for the project *“Truck-Navigator: A Safety and Passability Mapping System for Human-Centric Driving Assistance.”*
+
+---
+
+**April 1, 2026 | Research Funding**
+
+IMRL receives an [NSERC Discovery Grant](https://nserc-crsng.canada.ca/en/funding-opportunity/discovery-grants-individual-program) for the research program *“Toward Smart Forestry: Human-Led Platooning with Autonomous Trailers.”*
+
+---
+
+**December 12, 2025 | Research Funding**
+
+IMRL receives support from [ResearchNB](https://researchnb.ca/) Academic Startup Fund for the project *“Toward Smart Forestry: Semi-Autonomous Platooning Transportation.”*
+
+---
+
+**November 14, 2025 | Media Coverage**
+
+Springboard Atlantic:
+[UNB researcher explores autonomous truck technologies to tackle driver shortage in forestry](https://springboardatlantic.ca/unb-researcher-explores-autonomous-truck-technologies-to-tackle-driver-shortage-in-forestry/)
+
+---
+
+**November 12, 2025 | Media Coverage**
+
+UNB News:
+[UNB researcher explores human-in-the-loop autonomous truck technology to solve labour gaps in New Brunswick's forestry sector](https://blogs.unb.ca/newsroom/2025/11/yukun-lu.php)
+
+---
+
+**November 11, 2025 | Research Award**
+
+Elsevier:
+[Control Engineering Practice 2025 ECAB Best Paper Award](https://www.sciencedirect.com/journal/control-engineering-practice/about/news/control-engineering-practice-2025-ecab-best-paper-award)
+
+
+
+
+<!-- ==================== Visitor Map ==================== -->
+
+<div style="max-width: 450px; margin: 35px auto 15px; text-align: center;">
+  <script type="text/javascript"
+          id="mapmyvisitors"
+          src="https://mapmyvisitors.com/map.js?d=ehCgZ2wvmxoAOJJjRVAfeO_x2ngmSIHoTpTIfRugkaw&cl=ffffff&w=a">
+  </script>
 </div>

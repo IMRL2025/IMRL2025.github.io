@@ -1006,3 +1006,193 @@ html body .masthead svg {
   font-weight: 700;
   letter-spacing: 0.05em;
 }
+
+/* ==========================================================
+   IMRL Research Page — append to assets/css/main.scss
+   ========================================================== */
+
+.imrl-research-page {
+  --research-navy: #002754;
+  --research-accent: #F5AA1C;
+}
+
+.imrl-research-page [id] {
+  scroll-margin-top: 7rem;
+}
+
+.imrl-research-page .imrl-research-intro {
+  background-color: var(--research-navy);
+  margin-top: 0;
+  padding: clamp(1.5rem, 4vw, 3rem);
+}
+
+.imrl-research-page .imrl-research-eyebrow {
+  color: #BEE7F9;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  margin: 0 0 0.8rem;
+}
+
+.archive .imrl-research-intro h2,
+.page__content .imrl-research-intro h2 {
+  color: #FFFFFF;
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  border: 0;
+  padding: 0;
+  margin: 0 0 1rem;
+}
+
+.imrl-research-intro p {
+  max-width: 82ch;
+}
+
+.imrl-research-links,
+.imrl-project-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.imrl-research-links .imrl-btn-outline {
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+.imrl-research-links .imrl-btn-outline:hover {
+  color: #FFFFFF;
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.imrl-research-page .imrl-theme-index,
+.imrl-research-page .imrl-project-theme {
+  color: var(--imrl-primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.055em;
+  line-height: 1.5;
+  margin: 0 0 0.65rem;
+}
+
+.imrl-theme-grid .imrl-card:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+.imrl-theme-grid .imrl-card h3 {
+  font-size: 1.15rem;
+  margin: 0 0 0.8rem;
+}
+
+.imrl-theme-grid .imrl-research-question {
+  color: var(--imrl-primary);
+  font-style: italic;
+  font-weight: 600;
+}
+
+.imrl-project {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.6rem;
+  align-items: start;
+  padding: 1.8rem 0;
+  border-bottom: 1px solid var(--imrl-border);
+}
+
+.imrl-project-with-media {
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+}
+
+.imrl-project-body {
+  min-width: 0;
+}
+
+.imrl-project h3 {
+  font-size: 1.35rem;
+  margin: 0 0 0.75rem;
+}
+
+.imrl-project-body p {
+  max-width: 88ch;
+}
+
+.imrl-project-keywords {
+  font-size: 0.9rem;
+  margin-bottom: 0.65rem;
+}
+
+.imrl-project-note {
+  color: var(--imrl-muted);
+  font-size: 0.9rem;
+}
+
+.imrl-project-links .imrl-btn-outline {
+  font-size: 0.82rem;
+  padding: 0.5rem 0.85rem;
+  margin: 0;
+}
+
+.imrl-project-media {
+  min-width: 0;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.imrl-project-media figure {
+  display: block;
+  width: 100%;
+  margin: 0;
+}
+
+.imrl-project-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: var(--imrl-radius);
+}
+
+.imrl-project-media figcaption {
+  color: var(--imrl-muted);
+  font-size: 0.8rem;
+  line-height: 1.45;
+  margin: 0.45rem 0 0;
+  text-align: center;
+}
+
+.imrl-domain {
+  padding: 1.2rem;
+  border: 1px solid var(--imrl-border);
+  border-left: 3px solid var(--imrl-primary);
+  border-radius: var(--imrl-radius);
+}
+
+.imrl-domain h3 {
+  font-size: 1.05rem;
+  margin: 0 0 0.5rem;
+}
+
+.imrl-domain p:last-child {
+  font-size: 0.92rem;
+  margin-bottom: 0;
+}
+
+@media screen and (max-width: 800px) {
+  .imrl-project-with-media,
+  .imrl-research-page .imrl-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .imrl-project {
+    gap: 1rem;
+    padding: 1.4rem 0;
+  }
+
+  .imrl-project-media {
+    max-width: 620px;
+    width: 100%;
+    margin: 0 auto;
+  }
+}

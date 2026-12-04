@@ -1,12 +1,16 @@
+
 ---
 ---
 
 /*
- * This file controls what is imported from /_sass
- *
- * Note that the files are processed in the order they are imported, so they are partly
-   sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
+ * IMRL Website
+ * Custom AcademicPages stylesheet
+ * Design: UVic-inspired academic and engineering theme
  */
+
+/* ==========================================================
+   1. AcademicPages Core Imports
+   ========================================================== */
 
 @import
     "vendor/breakpoint/breakpoint",
@@ -42,41 +46,843 @@
     "vendor/magnific-popup/magnific-popup"
 ;
 
-/* ------------------------------------------------------------------
- * Custom overrides: make page and content span the full browser width
- * ------------------------------------------------------------------ */
 
-/* Main page container full-width */
-.page {
-  max-width: 100% !important;
-  width: 100% !important;
-  margin: 0;
-  padding: 0;
+/* ==========================================================
+   2. IMRL Brand Colours
+   ========================================================== */
+
+:root {
+  --imrl-primary: #005493;
+  --imrl-dark: #002754;
+  --imrl-accent: #F5AA1C;
+  --imrl-light-blue: #BEE7F9;
+
+  --imrl-background: #FFFFFF;
+  --imrl-surface: #F4F7FA;
+
+  --imrl-text: #333333;
+  --imrl-muted: #64748B;
+  --imrl-border: #D8E0E8;
+
+  --imrl-max-width: 1440px;
+  --imrl-radius: 6px;
 }
 
-/* Page content full-width with some side padding for readability */
+
+/* ==========================================================
+   3. Global Typography and Background
+   ========================================================== */
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family:
+    "Inter",
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+
+  background-color: var(--imrl-background);
+  color: var(--imrl-text);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--imrl-dark);
+  font-weight: 650;
+  line-height: 1.35;
+}
+
+h1 {
+  font-size: 2.1rem;
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin-top: 2.2rem;
+  margin-bottom: 1.2rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+p {
+  line-height: 1.7;
+}
+
+a {
+  color: var(--imrl-primary);
+  transition: color 0.2s ease;
+}
+
+a:visited {
+  color: var(--imrl-primary);
+}
+
+a:hover {
+  color: var(--imrl-dark);
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--imrl-accent);
+  outline-offset: 3px;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--imrl-border);
+  margin: 1.8rem 0;
+}
+
+
+/* ==========================================================
+   4. Masthead and Navigation
+   ========================================================== */
+
+.masthead {
+  background-color: var(--imrl-dark);
+  border-bottom: 3px solid var(--imrl-accent);
+  box-shadow: 0 2px 8px rgba(0, 39, 84, 0.08);
+}
+
+.masthead__inner-wrap {
+  max-width: var(--imrl-max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+.greedy-nav {
+  background-color: var(--imrl-dark);
+  min-height: 64px;
+}
+
+/* Website name and navigation links */
+
+.masthead a,
+.greedy-nav a,
+.greedy-nav a:visited {
+  color: #FFFFFF !important;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.masthead a:hover,
+.greedy-nav a:hover {
+  color: var(--imrl-light-blue) !important;
+}
+
+.masthead__menu-item--lg a,
+.greedy-nav .site-title {
+  font-size: 1.4rem;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+}
+
+/* Navigation hover underline */
+
+.greedy-nav .visible-links a::before {
+  background-color: var(--imrl-accent);
+}
+
+/* Mobile navigation */
+
+.greedy-nav button {
+  background-color: transparent;
+  color: #FFFFFF;
+}
+
+.greedy-nav .hidden-links {
+  background-color: var(--imrl-dark);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: var(--imrl-radius);
+}
+
+.greedy-nav .hidden-links a:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.navicon,
+.navicon::before,
+.navicon::after {
+  background-color: #FFFFFF;
+}
+
+/* Theme toggle and navigation icons */
+
+.masthead i,
+.masthead svg {
+  color: #FFFFFF;
+}
+
+
+/* ==========================================================
+   5. Main Page Layout
+   ========================================================== */
+
+#main {
+  width: 100%;
+  max-width: var(--imrl-max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 2rem;
+  padding-right: 2rem;
+}
+
+/* Full-width layout when there is no sidebar */
+
+.page,
+.archive {
+  max-width: 100%;
+  min-width: 0;
+}
+
+#main > .page:first-child,
+#main > .archive:first-child,
+.wide .page,
+.wide .archive {
+  float: none;
+  width: 100% !important;
+  margin-left: 0;
+  margin-right: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.page__inner-wrap,
 .page__content {
-  max-width: 100% !important;
-  width: 100% !important;
-  padding-left: 1.5rem;
-  padding-right: 1.5rem;
+  max-width: 100%;
+  width: 100%;
+  padding-left: 0;
+  padding-right: 0;
 }
 
-/* Optional: make hero wrapper full-width as well */
 .page__hero--overlay .wrapper {
-  max-width: 100% !important;
+  max-width: var(--imrl-max-width);
 }
 
-/* Make inner wrappers full-width on main content pages */
-.page__inner-wrap {
-  max-width: 100% !important;
-  width: 100% !important;
-  padding-left: 1.5rem;
-  padding-right: 1.5rem;
-}
-
-/* For pages where content is wrapped in .wrapper inside .page (e.g., home/about) */
 .page .wrapper {
-  max-width: 100% !important;
-  width: 100% !important;
+  max-width: 100%;
+  width: 100%;
+}
+
+/* Page titles */
+
+.page__title {
+  color: var(--imrl-dark);
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+/* Section headings */
+
+.page__content h2,
+.archive h2 {
+  color: var(--imrl-dark);
+  border-bottom: 1px solid var(--imrl-border);
+  padding-bottom: 0.6rem;
+}
+
+
+/* ==========================================================
+   6. Images and Media
+   ========================================================== */
+
+.page__content img,
+.archive img {
+  max-width: 100%;
+  height: auto;
+}
+
+.page__content figure img,
+.archive figure img {
+  border-radius: var(--imrl-radius);
+}
+
+.page__content figcaption,
+.archive figcaption {
+  color: var(--imrl-muted);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+iframe,
+video {
+  max-width: 100%;
+}
+
+
+/* ==========================================================
+   7. IMRL Buttons
+   ========================================================== */
+
+.imrl-btn,
+a.imrl-btn,
+.btn--primary {
+  display: inline-block;
+  background-color: var(--imrl-primary);
+  color: #FFFFFF !important;
+
+  padding: 12px 24px;
+  border: 1px solid var(--imrl-primary);
+  border-radius: var(--imrl-radius);
+
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none !important;
+
+  transition:
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.imrl-btn:hover,
+.btn--primary:hover {
+  background-color: var(--imrl-dark);
+  border-color: var(--imrl-dark);
+  color: #FFFFFF !important;
+  box-shadow: 0 3px 8px rgba(0, 39, 84, 0.12);
+}
+
+.imrl-btn-outline,
+a.imrl-btn-outline {
+  display: inline-block;
+  background-color: transparent;
+  color: var(--imrl-primary);
+
+  padding: 12px 24px;
+  border: 1px solid var(--imrl-primary);
+  border-radius: var(--imrl-radius);
+
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none !important;
+}
+
+.imrl-btn-outline:hover {
+  background-color: var(--imrl-surface);
+}
+
+
+/* ==========================================================
+   8. IMRL Hero Section
+   ========================================================== */
+
+.imrl-hero {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.imrl-hero img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--imrl-radius);
+}
+
+.imrl-hero h1 {
+  color: var(--imrl-dark);
+  font-size: clamp(1.7rem, 3vw, 2.6rem);
+  font-weight: 750;
+  margin: 1.5rem 0 0.7rem;
+}
+
+.imrl-hero-subtitle {
+  color: var(--imrl-primary);
+  font-size: 1.05rem;
+  font-weight: 500;
+  letter-spacing: 0.015em;
+}
+
+.imrl-hero-dark {
+  background-color: var(--imrl-dark);
+  color: #FFFFFF;
+  padding: 3rem 2rem;
+  border-radius: var(--imrl-radius);
+}
+
+.imrl-hero-dark h1 {
+  color: #FFFFFF;
+}
+
+.imrl-hero-dark .imrl-hero-subtitle {
+  color: var(--imrl-light-blue);
+}
+
+
+/* ==========================================================
+   9. IMRL Research Cards
+   ========================================================== */
+
+.imrl-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.imrl-card {
+  min-width: 0;
+  background-color: var(--imrl-surface);
+  border: 1px solid var(--imrl-border);
+  border-top: 4px solid var(--imrl-primary);
+  border-radius: var(--imrl-radius);
+  padding: 1.5rem;
+
+  transition:
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.imrl-card:hover {
+  box-shadow: 0 5px 16px rgba(0, 39, 84, 0.08);
+  transform: translateY(-2px);
+}
+
+.imrl-card h3 {
+  color: var(--imrl-dark);
+  margin-top: 0;
+  margin-bottom: 0.8rem;
+}
+
+.imrl-card p,
+.imrl-card li {
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.imrl-card ul {
+  margin-bottom: 0;
+}
+
+.imrl-card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+}
+
+
+/* ==========================================================
+   10. IMRL News
+   ========================================================== */
+
+.imrl-news-item {
+  display: grid;
+  grid-template-columns: 160px minmax(0, 1fr);
+  gap: 24px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--imrl-border);
+}
+
+.imrl-news-item:last-child {
+  border-bottom: none;
+}
+
+.imrl-news-date {
+  color: var(--imrl-primary);
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.imrl-news-category {
+  color: var(--imrl-muted);
+  font-size: 0.78rem;
+  margin-top: 4px;
+}
+
+.imrl-news-title {
+  color: var(--imrl-primary);
+  font-size: 1.05rem;
+  font-weight: 650;
+  line-height: 1.4;
+  margin: 0 0 6px;
+}
+
+.imrl-news-title a {
+  color: var(--imrl-primary);
+  text-decoration: none;
+}
+
+.imrl-news-title a:hover {
+  text-decoration: underline;
+}
+
+.imrl-news-content {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  margin: 0;
+}
+
+
+/* ==========================================================
+   11. Research Support and Partner Logos
+   ========================================================== */
+
+.imrl-sponsors {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.imrl-sponsor {
+  min-width: 0;
+  padding: 1.5rem 1rem;
+  text-align: center;
+
+  background-color: #FFFFFF;
+  border: 1px solid var(--imrl-border);
+  border-radius: var(--imrl-radius);
+}
+
+.imrl-sponsor img {
+  width: 100%;
+  max-width: 180px;
+  height: 75px;
+  object-fit: contain;
+  margin-bottom: 0.8rem;
+}
+
+.imrl-sponsor p {
+  color: var(--imrl-muted);
+  font-size: 0.85rem;
+  margin-bottom: 0;
+}
+
+
+/* ==========================================================
+   12. People and Researcher Cards
+   ========================================================== */
+
+.imrl-people-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(220px, 1fr));
+
+  gap: 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.imrl-person {
+  min-width: 0;
+  padding: 1.5rem;
+  text-align: center;
+  background-color: var(--imrl-surface);
+  border: 1px solid var(--imrl-border);
+  border-radius: var(--imrl-radius);
+}
+
+.imrl-person img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+}
+
+.imrl-person h3 {
+  color: var(--imrl-dark);
+  margin: 0.5rem 0;
+}
+
+.imrl-person-role {
+  color: var(--imrl-primary);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.imrl-person-description {
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+
+/* ==========================================================
+   13. Dark Highlight Section
+   ========================================================== */
+
+.imrl-section-dark {
+  background-color: var(--imrl-dark);
+  color: #FFFFFF;
+
+  padding: 2.5rem;
+  margin: 2.5rem 0;
+  border-radius: var(--imrl-radius);
+}
+
+.imrl-section-dark h1,
+.imrl-section-dark h2,
+.imrl-section-dark h3,
+.imrl-section-dark h4 {
+  color: #FFFFFF;
+  border-bottom: none;
+}
+
+.imrl-section-dark h2:first-child {
+  margin-top: 0;
+}
+
+.imrl-section-dark p,
+.imrl-section-dark li {
+  color: #FFFFFF;
+}
+
+.imrl-section-dark a {
+  color: var(--imrl-light-blue);
+}
+
+.imrl-section-dark .imrl-btn {
+  background-color: #FFFFFF;
+  color: var(--imrl-dark) !important;
+  border-color: #FFFFFF;
+}
+
+.imrl-section-dark .imrl-btn:hover {
+  background-color: var(--imrl-light-blue);
+  border-color: var(--imrl-light-blue);
+}
+
+.imrl-section-dark .imrl-btn-outline {
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+.imrl-section-dark .imrl-btn-outline:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+
+/* ==========================================================
+   14. Tables
+   ========================================================== */
+
+.page__content table,
+.archive table {
+  font-size: 0.9rem;
+}
+
+.page__content thead,
+.archive thead {
+  background-color: var(--imrl-dark);
+  color: #FFFFFF;
+}
+
+.page__content th,
+.archive th {
+  padding: 0.8rem;
+}
+
+.page__content td,
+.archive td {
+  padding: 0.7rem;
+  border-color: var(--imrl-border);
+}
+
+.page__content tbody tr:nth-child(even),
+.archive tbody tr:nth-child(even) {
+  background-color: var(--imrl-surface);
+}
+
+
+/* ==========================================================
+   15. Footer
+   ========================================================== */
+
+.page__footer {
+  background-color: var(--imrl-dark);
+  color: #FFFFFF;
+  border-top: 3px solid var(--imrl-accent);
+  margin-top: 4rem;
+}
+
+.page__footer footer {
+  max-width: var(--imrl-max-width);
+  margin-left: auto;
+  margin-right: auto;
+  padding: 2rem;
+}
+
+.page__footer a,
+.page__footer a:visited {
+  color: #FFFFFF !important;
+}
+
+.page__footer a:hover {
+  color: var(--imrl-light-blue) !important;
+}
+
+.page__footer-follow,
+.page__footer-copyright {
+  color: #DCE8F2;
+}
+
+.page__footer i,
+.page__footer svg {
+  color: #FFFFFF;
+}
+
+
+/* ==========================================================
+   16. Dark Mode Compatibility
+   ========================================================== */
+
+html[data-theme="dark"] {
+  --imrl-primary: #91C9EF;
+  --imrl-dark: #BEE7F9;
+
+  --imrl-background: #121820;
+  --imrl-surface: #1C2733;
+  --imrl-text: #E6EDF5;
+  --imrl-muted: #A9B8CA;
+  --imrl-border: #354659;
+}
+
+html[data-theme="dark"] .masthead,
+html[data-theme="dark"] .greedy-nav,
+html[data-theme="dark"] .greedy-nav .hidden-links,
+html[data-theme="dark"] .page__footer,
+html[data-theme="dark"] .imrl-section-dark,
+html[data-theme="dark"] .imrl-hero-dark {
+  background-color: #002754;
+}
+
+html[data-theme="dark"] .imrl-btn,
+html[data-theme="dark"] .btn--primary {
+  background-color: #005493;
+  border-color: #005493;
+}
+
+html[data-theme="dark"] .imrl-section-dark .imrl-btn {
+  background-color: #FFFFFF;
+  color: #002754 !important;
+  border-color: #FFFFFF;
+}
+
+html[data-theme="dark"] .imrl-sponsor {
+  background-color: var(--imrl-surface);
+}
+
+html[data-theme="dark"] .page__content thead,
+html[data-theme="dark"] .archive thead {
+  background-color: #002754;
+}
+
+
+/* ==========================================================
+   17. Responsive Layout
+   ========================================================== */
+
+@media screen and (max-width: 1024px) {
+
+  #main {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  .masthead__inner-wrap {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  .imrl-sponsors {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+@media screen and (max-width: 600px) {
+
+  html {
+    font-size: 15px;
+  }
+
+  #main {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .masthead__inner-wrap {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  h1,
+  .page__title {
+    font-size: 1.7rem;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  .imrl-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .imrl-news-item {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 16px 0;
+  }
+
+  .imrl-sponsors {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .imrl-section-dark,
+  .imrl-hero-dark {
+    padding: 1.5rem;
+  }
+
+  .imrl-hero h1 {
+    font-size: 1.7rem;
+  }
+
+  .page__footer footer {
+    padding: 1.5rem;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  .imrl-card,
+  .imrl-btn,
+  a {
+    transition: none;
+  }
+
+  .imrl-card:hover {
+    transform: none;
+  }
+
 }

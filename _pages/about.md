@@ -32,11 +32,7 @@ The **Intelligent Mobility and Robotics Lab (IMRL)** advances research in Physic
   <h2>Join Our Lab</h2>
 
   <p>
-    We welcome motivated researchers who are passionate about understanding the physical world and developing intelligent robotic systems that can operate safely and effectively within it.
-  </p>
-
-  <p>
-    We are committed to fostering an inclusive and collaborative research environment. Women and individuals from underrepresented groups in engineering and STEM are particularly encouraged to apply.
+    We welcome motivated researchers who are passionate about understanding the physical world and developing intelligent robotic systems that can operate safely and effectively within it. We are committed to fostering an inclusive and collaborative research environment. Women and individuals from underrepresented groups in engineering and STEM are particularly encouraged to apply.
   </p>
 
   <h3>Graduate Researchers (MScE and PhD)</h3>

@@ -886,3 +886,46 @@ html[data-theme="dark"] .archive thead {
   }
 
 }
+/* ==========================================================
+   18. Homepage Components
+   ========================================================== */
+
+.imrl-hero img.imrl-logo {
+  display: block;
+  width: 60%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 0;
+}
+
+.imrl-visitor-map {
+  max-width: 450px;
+  margin: 35px auto 15px;
+  text-align: center;
+}
+
+.archive .imrl-section-dark h2,
+.page__content .imrl-section-dark h2 {
+  color: #FFFFFF;
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.imrl-section-dark h3 {
+  margin-top: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.imrl-section-dark p {
+  font-size: 0.95rem;
+}
+
+.imrl-section-dark p:last-child {
+  margin-bottom: 0;
+}
+
+@media screen and (max-width: 600px) {
+  .imrl-hero img.imrl-logo {
+    width: 85%;
+  }
+}

@@ -885,6 +885,7 @@ html[data-theme="dark"] .archive thead {
   }
 
 }
+
 /* ==========================================================
    18. Homepage Components
    ========================================================== */
@@ -927,4 +928,92 @@ html[data-theme="dark"] .archive thead {
   .imrl-hero img.imrl-logo {
     width: 85%;
   }
+}
+
+/* ==========================================================
+   19. Masthead Colour Fix
+   ========================================================== */
+
+.masthead {
+  background: #002754 !important;
+  border-bottom: 3px solid #F5AA1C;
+}
+
+.masthead__inner-wrap,
+.masthead__menu,
+.greedy-nav,
+.greedy-nav .visible-links,
+.greedy-nav .visible-links li,
+.masthead__menu-item {
+  background: transparent !important;
+}
+
+/* Navigation text */
+
+.masthead a,
+.masthead a:visited,
+.greedy-nav a,
+.greedy-nav a:visited {
+  color: #FFFFFF !important;
+  background: transparent !important;
+}
+
+.masthead a:hover,
+.greedy-nav a:hover {
+  color: #BEE7F9 !important;
+}
+
+/* Navigation underline */
+
+.greedy-nav .visible-links a::before {
+  background: #F5AA1C !important;
+}
+
+/* Mobile menu */
+
+.greedy-nav .hidden-links {
+  background: #002754 !important;
+  border: 1px solid #345475;
+}
+
+.greedy-nav .hidden-links li {
+  background: transparent !important;
+}
+
+.greedy-nav button {
+  background: transparent !important;
+  color: #FFFFFF !important;
+}
+
+.navicon,
+.navicon::before,
+.navicon::after {
+  background: #FFFFFF !important;
+}
+
+/* Theme switch */
+
+.masthead i,
+.masthead svg {
+  color: #FFFFFF !important;
+}
+
+.masthead__inner-wrap {
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+
+.greedy-nav {
+  min-height: 50px;
+}
+
+.greedy-nav .visible-links a {
+  margin-left: 1rem;
+  margin-right: 1rem;
+}
+
+.masthead__menu-item--lg a {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
 }

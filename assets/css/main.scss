@@ -892,7 +892,8 @@ html[data-theme="dark"] .archive thead {
 
 .imrl-hero img.imrl-logo {
   display: block;
-  width: 60%;
+  width: 40%;
+  max-width: 600px;
   height: auto;
   margin: 0 auto;
   border-radius: 0;
@@ -926,7 +927,7 @@ html[data-theme="dark"] .archive thead {
 
 @media screen and (max-width: 600px) {
   .imrl-hero img.imrl-logo {
-    width: 85%;
+    width: 75%;
   }
 }
 

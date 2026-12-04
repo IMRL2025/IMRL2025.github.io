@@ -1,0 +1,98 @@
+---
+layout: archive
+title: "Our People"
+permalink: /portfolio/
+description: "Meet the researchers and alumni of the Intelligent Mobility and Robotics Lab."
+author_profile: false
+classes: wide
+---
+
+<div class="imrl-team">
+  <p class="imrl-team-intro">Our interdisciplinary team brings together expertise in engineering, robotics, artificial intelligence, and human-centred autonomy.</p>
+
+  {% assign pi = site.data.people.principal_investigator %}
+  <section class="imrl-team-section" aria-labelledby="pi-heading">
+    <h2 id="pi-heading">Principal Investigator</h2>
+    <article class="imrl-team-pi">
+      <div class="imrl-team-portrait">
+        {% if pi.photo and pi.photo != empty %}
+          <img src="{{ pi.photo | relative_url | escape }}" alt="{{ pi.name | escape }}" width="800" height="1000">
+        {% else %}
+          <span class="imrl-team-initials" aria-hidden="true">{{ pi.initials | escape }}</span>
+        {% endif %}
+      </div>
+      <div class="imrl-team-pi-info">
+        <h3>{{ pi.name | escape }}</h3>
+        <p class="imrl-team-role">{{ pi.role | escape }}</p>
+        {% for appointment in pi.appointments %}
+          <p class="imrl-team-appointment">{{ appointment | escape }}</p>
+        {% endfor %}
+        <p>{{ pi.bio | escape }}</p>
+        <p><strong>Research interests:</strong> {{ pi.research_topic | escape }}</p>
+        <div class="imrl-team-links">
+          {% for link in pi.links %}
+            <a href="{{ link.url | escape }}">{{ link.label | escape }}</a>
+          {% endfor %}
+        </div>
+      </div>
+    </article>
+  </section>
+
+  {% assign groups = 'graduate|undergraduate|research_staff|visiting_scholars|alumni' | split: '|' %}
+  {% assign headings = 'Graduate Researchers|Undergraduate Researchers|Research Staff|Visiting Scholars|Alumni' | split: '|' %}
+  {% for group in groups %}
+    {% assign members = site.data.people[group] %}
+    {% if members and members.size > 0 %}
+    <section class="imrl-team-section" aria-labelledby="{{ group }}-heading">
+      <h2 id="{{ group }}-heading">{{ headings[forloop.index0] }}</h2>
+      {% if group == 'alumni' %}
+        <p class="imrl-team-intro">We gratefully acknowledge the contributions of our former lab members.</p>
+      {% endif %}
+      <div class="imrl-team-grid{% if group == 'alumni' %} imrl-team-grid--alumni{% endif %}">
+        {% for person in members %}
+        <article class="imrl-team-member">
+          <div class="imrl-team-portrait">
+            {% if person.photo and person.photo != empty %}
+              <img src="{{ person.photo | relative_url | escape }}" alt="{{ person.name | escape }}" width="800" height="1000" loading="lazy">
+            {% else %}
+              <span class="imrl-team-initials" aria-hidden="true">{{ person.initials | escape }}</span>
+            {% endif %}
+          </div>
+          <h3>{{ person.name | escape }}</h3>
+          <p class="imrl-team-role">{{ person.role | escape }}</p>
+          {% if person.start and person.start != empty and person.end and person.end != empty %}
+            <p class="imrl-team-period">{{ person.start | escape }} – {{ person.end | escape }}</p>
+          {% endif %}
+          {% if person.research_topic and person.research_topic != empty %}
+            <p class="imrl-team-topic">{{ person.research_topic | escape }}</p>
+          {% endif %}
+          {% if person.background and person.background != empty %}
+            <p class="imrl-team-background">{{ person.background | escape }}</p>
+          {% endif %}
+          {% if person.current_position and person.current_position != empty %}
+            <p class="imrl-team-destination"><strong>Current position:</strong> {{ person.current_position | escape }}</p>
+          {% endif %}
+          {% if person.links and person.links.size > 0 %}
+            <div class="imrl-team-links">
+              {% for link in person.links %}
+                <a href="{{ link.url | escape }}">{{ link.label | escape }}</a>
+              {% endfor %}
+            </div>
+          {% endif %}
+          {% if person.profile and person.profile != empty %}
+            <a class="imrl-team-profile" href="{{ person.profile | relative_url | escape }}">Profile <span aria-hidden="true">&rarr;</span><span class="sr-only">: {{ person.name | escape }}</span></a>
+          {% endif %}
+        </article>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+  {% endfor %}
+
+  <section class="imrl-section-dark imrl-team-join">
+    <h2>Join Our Team</h2>
+    <p>We welcome motivated researchers from diverse academic backgrounds to advance the future of Physical AI and robotics.</p>
+    <a class="imrl-btn" href="{{ '/' | relative_url }}">Explore Research Opportunities &rarr;</a>
+    <a class="imrl-btn-outline" href="mailto:yukun.lu@unb.ca">Contact Us</a>
+  </section>
+</div>

@@ -29,7 +29,7 @@ The **Intelligent Mobility and Robotics Lab (IMRL)** advances research in Physic
 
 <!-- ==================== Join Our Lab ==================== -->
 
-<div style="background: #17334b; color: white; padding: 30px; border-radius: 8px; margin: 40px 0;">
+<div style="background: #002754; color: white; padding: 30px; border-radius: 8px; margin: 40px 0;">
 
   <h2 style="color: white; border-bottom: none; margin-top: 0;">
     Join Our Lab
@@ -39,7 +39,7 @@ The **Intelligent Mobility and Robotics Lab (IMRL)** advances research in Physic
     We welcome motivated researchers who are passionate about understanding the physical world and developing intelligent robotic systems that can operate safely and effectively within it.   
   </p>
 
-  <p style="font-size: 0.9em;">
+  <p>
     We are committed to fostering an inclusive and collaborative research environment. Women and individuals from underrepresented groups in engineering and STEM are particularly encouraged to apply.
   </p>
 
@@ -68,50 +68,210 @@ The **Intelligent Mobility and Robotics Lab (IMRL)** advances research in Physic
 
 
 
-## Latest News
 
-**April 10, 2026 | Research Funding**
+<!-- ==================== Latest News ==================== -->
 
-IMRL receives support from the Harrison McCain Foundation Young Scholars Award for the project *“CurveGuard: A Physics-Informed Predictive Speed and Braking Advisory System for Heavy Trucks.”*
+<h2 style="color: #002754;">Latest News</h2>
 
----
+<style>
+  .imrl-news-item {
+    display: grid;
+    grid-template-columns: 160px minmax(0, 1fr);
+    gap: 24px;
+    padding: 20px 0;
+    border-bottom: 1px solid #e0e5eb;
+  }
 
-**April 2, 2026 | Research Funding**
+  .imrl-news-date {
+    color: #005493;
+    font-size: 0.85em;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
 
-IMRL receives support from the University Research Fund for the project *“Truck-Navigator: A Safety and Passability Mapping System for Human-Centric Driving Assistance.”*
+  .imrl-news-category {
+    color: #64748b;
+    font-size: 0.75em;
+    margin-top: 5px;
+  }
 
----
+  .imrl-news-title {
+    color: #005493;
+    font-size: 1.05em;
+    font-weight: 600;
+    margin: 0 0 6px;
+    line-height: 1.4;
+  }
 
-**April 1, 2026 | Research Funding**
+  .imrl-news-title a {
+    color: #005493;
+    text-decoration: none;
+  }
 
-IMRL receives an [NSERC Discovery Grant](https://nserc-crsng.canada.ca/en/funding-opportunity/discovery-grants-individual-program) for the research program *“Toward Smart Forestry: Human-Led Platooning with Autonomous Trailers.”*
+  .imrl-news-title a:hover {
+    text-decoration: underline;
+  }
 
----
+  .imrl-news-content {
+    font-size: 0.9em;
+    line-height: 1.6;
+    margin: 0;
+  }
 
-**December 12, 2025 | Research Funding**
+  @media screen and (max-width: 600px) {
+    .imrl-news-item {
+      grid-template-columns: 1fr;
+      gap: 8px;
+      padding: 16px 0;
+    }
+  }
+</style>
 
-IMRL receives support from [ResearchNB](https://researchnb.ca/) Academic Startup Fund for the project *“Toward Smart Forestry: Semi-Autonomous Platooning Transportation.”*
+<div class="imrl-news">
 
----
+  <!-- News Item 1 -->
 
-**November 14, 2025 | Media Coverage**
+  <div class="imrl-news-item">
+    <div>
+      <div class="imrl-news-date">April 10, 2026</div>
+      <div class="imrl-news-category">Research Funding</div>
+    </div>
+    <div>
+      <div class="imrl-news-title">
+        Harrison McCain Foundation Young Scholars Award
+      </div>
+      <p class="imrl-news-content">
+        IMRL receives support for the project
+        <em>“CurveGuard: A Physics-Informed Predictive Speed
+        and Braking Advisory System for Heavy Trucks.”</em>
+      </p>
+    </div>
+  </div>
 
-Springboard Atlantic:
-[UNB researcher explores autonomous truck technologies to tackle driver shortage in forestry](https://springboardatlantic.ca/unb-researcher-explores-autonomous-truck-technologies-to-tackle-driver-shortage-in-forestry/)
+  <!-- News Item 2 -->
 
----
+  <div class="imrl-news-item">
+    <div>
+      <div class="imrl-news-date">April 2, 2026</div>
+      <div class="imrl-news-category">Research Funding</div>
+    </div>
+    <div>
+      <div class="imrl-news-title">
+        University Research Fund
+      </div>
+      <p class="imrl-news-content">
+        IMRL receives support for the project
+        <em>“Truck-Navigator: A Safety and Passability Mapping
+        System for Human-Centric Driving Assistance.”</em>
+      </p>
+    </div>
+  </div>
 
-**November 12, 2025 | Media Coverage**
+  <!-- News Item 3 -->
 
-UNB News:
-[UNB researcher explores human-in-the-loop autonomous truck technology to solve labour gaps in New Brunswick's forestry sector](https://blogs.unb.ca/newsroom/2025/11/yukun-lu.php)
+  <div class="imrl-news-item">
+    <div>
+      <div class="imrl-news-date">April 1, 2026</div>
+      <div class="imrl-news-category">Research Funding</div>
+    </div>
+    <div>
+      <div class="imrl-news-title">
+        <a href="https://nserc-crsng.canada.ca/en/funding-opportunity/discovery-grants-individual-program">
+          NSERC Discovery Grant
+        </a>
+      </div>
+      <p class="imrl-news-content">
+        IMRL receives support for the research program
+        <em>“Toward Smart Forestry: Human-Led Platooning
+        with Autonomous Trailers.”</em>
+      </p>
+    </div>
+  </div>
 
----
+  <!-- News Item 4 -->
 
-**November 11, 2025 | Research Award**
+  <div class="imrl-news-item">
+    <div>
+      <div class="imrl-news-date">December 12, 2025</div>
+      <div class="imrl-news-category">Research Funding</div>
+    </div>
+    <div>
+      <div class="imrl-news-title">
+        <a href="https://researchnb.ca/">
+          ResearchNB Academic Startup Fund
+        </a>
+      </div>
+      <p class="imrl-news-content">
+        IMRL receives support for the project
+        <em>“Toward Smart Forestry: Semi-Autonomous
+        Platooning Transportation.”</em>
+      </p>
+    </div>
+  </div>
 
-Elsevier:
-[Control Engineering Practice 2025 ECAB Best Paper Award](https://www.sciencedirect.com/journal/control-engineering-practice/about/news/control-engineering-practice-2025-ecab-best-paper-award)
+  <!-- News Item 5 -->
+
+  <div class="imrl-news-item">
+    <div>
+      <div class="imrl-news-date">November 14, 2025</div>
+      <div class="imrl-news-category">Media Coverage</div>
+    </div>
+    <div>
+      <div class="imrl-news-title">
+        IMRL Featured by Springboard Atlantic
+      </div>
+      <p class="imrl-news-content">
+        <a href="https://springboardatlantic.ca/unb-researcher-explores-autonomous-truck-technologies-to-tackle-driver-shortage-in-forestry/">
+          UNB researcher explores autonomous truck technologies
+          to tackle driver shortage in forestry.
+        </a>
+      </p>
+    </div>
+  </div>
+
+  <!-- News Item 6 -->
+
+  <div class="imrl-news-item">
+    <div>
+      <div class="imrl-news-date">November 12, 2025</div>
+      <div class="imrl-news-category">Media Coverage</div>
+    </div>
+    <div>
+      <div class="imrl-news-title">
+        IMRL Featured by UNB News
+      </div>
+      <p class="imrl-news-content">
+        <a href="https://blogs.unb.ca/newsroom/2025/11/yukun-lu.php">
+          UNB researcher explores human-in-the-loop autonomous
+          truck technology to solve labour gaps in New Brunswick's
+          forestry sector.
+        </a>
+      </p>
+    </div>
+  </div>
+
+  <!-- News Item 7 -->
+
+  <div class="imrl-news-item">
+    <div>
+      <div class="imrl-news-date">November 11, 2025</div>
+      <div class="imrl-news-category">Research Award</div>
+    </div>
+    <div>
+      <div class="imrl-news-title">
+        Control Engineering Practice Best Paper Award
+      </div>
+      <p class="imrl-news-content">
+        <a href="https://www.sciencedirect.com/journal/control-engineering-practice/about/news/control-engineering-practice-2025-ecab-best-paper-award">
+          2025 ECAB Best Paper Award
+        </a>
+      </p>
+    </div>
+  </div>
+
+</div>
+
+
 
 
 

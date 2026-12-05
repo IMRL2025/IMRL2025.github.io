@@ -25,33 +25,6 @@ redirect_from:
 The **Intelligent Mobility and Robotics Lab (IMRL)** advances research in Physical AI, robotics, and human-centred autonomy by integrating artificial intelligence, system dynamics, perception, decision-making, and control. Our mission is to enable intelligent machines to understand the physical world, reason under uncertainty, interact effectively with humans, and perform safe and reliable actions in complex real-world environments.
 
 
-<!-- Join Our Lab -->
-
-<div class="imrl-section-accent">
-
-  <h2>Join Our Lab</h2>
-
-  <p>
-    We welcome motivated researchers who are passionate about understanding the physical world and developing intelligent robotic systems that can operate safely and effectively within it. We are committed to fostering an inclusive and collaborative research environment. Women and individuals from underrepresented groups in engineering and STEM are particularly encouraged to apply.
-  </p>
-
-  <h3>Graduate Students (MSc and PhD)</h3>
-  <p>
-    Prospective students with backgrounds in mechanical engineering, mechatronics, electrical and computer engineering, robotics, computer science, or related disciplines are encouraged to apply.
-  </p>
-
-  <h3>Postdoctoral Fellows and Visiting Scholars</h3>
-  <p>
-    We welcome researchers interested in Physical AI, robotic systems, system dynamics and control, and cooperative autonomy.
-  </p>
-
-  <h3>Undergraduate Research Assistants</h3>
-  <p>
-    Research opportunities may involve robotic platform development, ROS 2, Python, computer vision, machine learning, embedded systems, and experimental testing.
-  </p>
-
-</div>
-
 
 <!-- Latest News -->
 
@@ -165,3 +138,92 @@ The **Intelligent Mobility and Robotics Lab (IMRL)** advances research in Physic
   </div>
 
 </div>
+
+
+<!-- ==================== Join Our Lab ==================== -->
+
+<section class="imrl-join">
+
+  <!-- Left: Recruitment introduction -->
+
+  <div class="imrl-join-intro">
+
+    <div class="imrl-join-accent"></div>
+
+    <h2>Join Our Lab.</h2>
+
+    <p class="imrl-join-tagline">
+      Build intelligent machines for the physical world.
+    </p>
+
+    <div class="imrl-join-bottom">
+
+      <a class="imrl-join-btn"
+         href="mailto:yukun.lu@unb.ca">
+        Contact Us &rarr;
+      </a>
+
+    </div>
+
+  </div>
+
+  <!-- Right: Research opportunities -->
+
+  <div class="imrl-join-content">
+
+    <div class="imrl-join-item">
+
+      <div class="imrl-join-category">
+        01 — Graduate Students (MSc and PhD)
+      </div>
+
+      <p>
+        Prospective students with backgrounds in mechanical
+        engineering, mechatronics, electrical and computer
+        engineering, robotics, computer science, or related
+        disciplines are encouraged to apply.
+      </p>
+
+    </div>
+
+    <div class="imrl-join-item">
+
+      <div class="imrl-join-category">
+        02 — Postdoctoral Fellows and Visiting Scholars
+      </div>
+
+      <p>
+        We welcome researchers interested in Physical AI,
+        robotic systems, system dynamics and control,
+        and cooperative autonomy.
+      </p>
+
+    </div>
+
+    <div class="imrl-join-item">
+
+      <div class="imrl-join-category">
+        03 — Undergraduate Research Assistants
+      </div>
+
+      <p>
+        Research opportunities may involve robotic platform
+        development, computer vision, embedded systems, and
+        experimental testing.
+      </p>
+
+    </div>
+
+    <div class="imrl-join-inclusion">
+
+      We are committed to fostering an inclusive and
+      collaborative research environment. Women and
+      individuals from underrepresented groups in
+      engineering and STEM are particularly encouraged
+      to apply.
+
+    </div>
+
+  </div>
+
+</section>

@@ -140,90 +140,48 @@ The **Intelligent Mobility and Robotics Lab (IMRL)** advances research in Physic
 </div>
 
 
-<!-- ==================== Join Our Lab ==================== -->
+<!-- Join Our Lab -->
 
-<section class="imrl-join">
-
-  <!-- Left: Recruitment introduction -->
-
+<div class="imrl-join" markdown="0">
   <div class="imrl-join-intro">
-
     <div class="imrl-join-accent"></div>
-
     <h2>Join Our Lab.</h2>
-
     <p class="imrl-join-tagline">
       Build intelligent machines for the physical world.
     </p>
-
     <div class="imrl-join-bottom">
-
-      <a class="imrl-join-btn"
-         href="mailto:yukun.lu@unb.ca">
+      <a class="imrl-join-btn" href="mailto:yukun.lu@unb.ca">
         Contact Us &rarr;
       </a>
-
     </div>
-
   </div>
-
-  <!-- Right: Research opportunities -->
-
   <div class="imrl-join-content">
-
     <div class="imrl-join-item">
-
-      <div class="imrl-join-category">
-        01 — Graduate Students (MSc and PhD)
-      </div>
-
+      <h3><span>01</span> Graduate Students (MSc and PhD)</h3>
       <p>
-        Prospective students with backgrounds in mechanical
-        engineering, mechatronics, electrical and computer
-        engineering, robotics, computer science, or related
-        disciplines are encouraged to apply.
+        Prospective students with backgrounds in mechanical engineering,
+        mechatronics, electrical and computer engineering, robotics,
+        computer science, or related disciplines are encouraged to apply.
       </p>
-
     </div>
-
     <div class="imrl-join-item">
-
-      <div class="imrl-join-category">
-        02 — Postdoctoral Fellows and Visiting Scholars
-      </div>
-
+      <h3><span>02</span> Postdoctoral Fellows and Visiting Scholars</h3>
       <p>
-        We welcome researchers interested in Physical AI,
-        robotic systems, system dynamics and control,
-        and cooperative autonomy.
+        We welcome researchers interested in Physical AI, robotic systems,
+        system dynamics and control, and cooperative autonomy.
       </p>
-
     </div>
-
     <div class="imrl-join-item">
-
-      <div class="imrl-join-category">
-        03 — Undergraduate Research Assistants
-      </div>
-
+      <h3><span>03</span> Undergraduate Research Assistants</h3>
       <p>
-        Research opportunities may involve robotic platform
-        development, computer vision, embedded systems, and
-        experimental testing.
+        Research opportunities may involve robotic platform development,
+        computer vision, embedded systems, and experimental testing.
       </p>
-
     </div>
-
     <div class="imrl-join-inclusion">
-
-      We are committed to fostering an inclusive and
-      collaborative research environment. Women and
-      individuals from underrepresented groups in
-      engineering and STEM are particularly encouraged
-      to apply.
-
+      We are committed to fostering an inclusive and collaborative
+      research environment. Women and individuals from underrepresented
+      groups in engineering and STEM are particularly encouraged to apply.
     </div>
-
   </div>
-
-</section>
+</div>

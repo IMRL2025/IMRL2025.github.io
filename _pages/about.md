@@ -145,7 +145,7 @@ The **Intelligent Mobility and Robotics Lab (IMRL)** advances research in Physic
 <div class="imrl-join" markdown="0">
   <div class="imrl-join-intro">
     <div class="imrl-join-accent"></div>
-    <h2>Join Our Lab.</h2>
+    <h2>Join Our Lab</h2>
     <p class="imrl-join-tagline">
       Build intelligent machines for the physical world.
     </p>

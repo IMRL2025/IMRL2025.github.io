@@ -1376,3 +1376,235 @@ html[data-theme="dark"] .imrl-section-light h3 {
 @media (max-width: 600px) {
   .imrl-section-accent, .imrl-section-gold { padding: 1.5rem; }
 }
+
+
+/* ==========================================================
+   IMRL Recruitment — Split Layout
+   ========================================================== */
+
+.imrl-join {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 7fr);
+  margin: 2.5rem 0;
+  border: 1px solid var(--imrl-border);
+  border-radius: var(--imrl-radius);
+  overflow: hidden;
+}
+
+
+/* Left panel */
+
+.imrl-join-intro {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+
+  background-color: var(--imrl-band);
+  color: var(--imrl-on-dark);
+
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.imrl-join-eyebrow {
+  color: var(--imrl-on-dark-muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 1.2rem;
+}
+
+.imrl-join-accent {
+  width: 45px;
+  height: 4px;
+  background-color: var(--imrl-accent);
+  margin-bottom: 1.4rem;
+}
+
+
+/* Main recruitment heading */
+
+.imrl-join .imrl-join-intro h2 {
+  color: var(--imrl-on-dark);
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.2;
+
+  margin: 0 0 1.2rem;
+  padding: 0;
+  border: none;
+}
+
+/* Remove global section heading decoration */
+
+.imrl-join .imrl-join-intro h2::after {
+  display: none;
+  content: none;
+}
+
+.imrl-join .imrl-join-tagline {
+  color: var(--imrl-on-dark);
+  font-size: 1.15rem;
+  font-weight: 400;
+  line-height: 1.65;
+  margin: 0 0 2rem;
+}
+
+
+/* Bottom of left panel */
+
+.imrl-join-bottom {
+  margin-top: auto;
+}
+
+.imrl-join .imrl-join-motto {
+  color: var(--imrl-on-dark-muted);
+  font-size: 0.82rem;
+  line-height: 1.6;
+  margin: 0 0 1rem;
+}
+
+
+/* Contact button */
+
+.imrl-join a.imrl-join-btn {
+  display: inline-block;
+
+  background-color: #C96B3C;
+  color: #1B211D !important;
+
+  padding: 12px 22px;
+  border-radius: 5px;
+
+  font-size: 0.9rem;
+  font-weight: 650;
+  line-height: 1.5;
+
+  text-decoration: none !important;
+  transition: background-color 0.2s ease;
+}
+
+.imrl-join a.imrl-join-btn:hover {
+  background-color: #A95532;
+  color: #FFFFFF !important;
+}
+
+
+/* Right panel */
+
+.imrl-join-content {
+  min-width: 0;
+  background-color: var(--imrl-surface);
+  color: var(--imrl-text);
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.imrl-join-item {
+  padding: 1.3rem 0;
+  border-bottom: 1px solid var(--imrl-border);
+}
+
+.imrl-join-item:first-child {
+  padding-top: 0;
+}
+
+
+/* Recruitment categories */
+
+.imrl-join-category {
+  color: var(--imrl-accent-dark);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.075em;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.imrl-join .imrl-join-content h3 {
+  color: var(--imrl-dark);
+  font-size: 1.15rem;
+  font-weight: 650;
+  line-height: 1.4;
+  margin: 0 0 0.65rem;
+}
+
+.imrl-join .imrl-join-content p {
+  color: var(--imrl-text);
+  font-size: 0.95rem;
+  line-height: 1.65;
+  margin: 0;
+}
+
+
+/* Inclusion statement */
+
+.imrl-join-inclusion {
+  color: var(--imrl-muted);
+  font-size: 0.85rem;
+  font-style: italic;
+  line-height: 1.65;
+  padding-top: 1.25rem;
+}
+
+
+/* Dark mode */
+
+html[data-theme="dark"] .imrl-join-category {
+  color: #E3A17C;
+}
+
+
+/* Tablet layout */
+
+@media screen and (max-width: 1000px) {
+
+  .imrl-join {
+    grid-template-columns: minmax(0, 35fr) minmax(0, 65fr);
+  }
+
+}
+
+
+/* Mobile layout */
+
+@media screen and (max-width: 700px) {
+
+  .imrl-join {
+    grid-template-columns: minmax(0, 1fr);
+    margin: 2rem 0;
+  }
+
+  .imrl-join-intro,
+  .imrl-join-content {
+    padding: 1.5rem;
+  }
+
+  .imrl-join .imrl-join-intro h2 {
+    font-size: 2rem;
+  }
+
+  .imrl-join .imrl-join-tagline {
+    font-size: 1.05rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .imrl-join-bottom {
+    margin-top: 0;
+  }
+
+  .imrl-join-item {
+    padding: 1.1rem 0;
+  }
+
+}
+
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .imrl-join a.imrl-join-btn {
+    transition: none;
+  }
+
+}

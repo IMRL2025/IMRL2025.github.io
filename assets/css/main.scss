@@ -4,7 +4,7 @@
 /*
  * IMRL Website
  * Custom AcademicPages stylesheet
- * Design: UVic-inspired academic and engineering theme
+ * Design: Forest green, oat beige and terracotta
  */
 
 /* ==========================================================
@@ -51,20 +51,23 @@
    ========================================================== */
 
 :root {
-  --imrl-primary: #005493;
-  --imrl-dark: #002754;
-  --imrl-accent: #F5AA1C;
-  --imrl-light-blue: #BEE7F9;
+  --imrl-primary: #144D3A;      /* 主绿色 */
+  --imrl-dark: #103B2D;         /* 更深的绿色 */
+  --imrl-accent: #C96B3C;       /* 暖橙 / highlight */
+  --imrl-accent-dark: #A95532;  /* 深砖红 */
 
-  --imrl-background: #FFFFFF;
-  --imrl-surface: #F4F7FA;
+  --imrl-background: #F3EDE3;   /* 整个网页背景：燕麦色 */
+  --imrl-surface: #FBF8F2;      /* 卡片/浅色区块背景 */
+  --imrl-text: #2F2B27;         /* 正文 */
+  --imrl-muted: #6A675F;        /* 次级文字 */
+  --imrl-border: #DDD2C2;       /* 边框 */
 
-  --imrl-text: #333333;
-  --imrl-muted: #64748B;
-  --imrl-border: #D8E0E8;
-
+  --imrl-on-dark: #FBF8F2;
+  --imrl-on-dark-muted: #E4DDCE;
+  --imrl-band: #103B2D;
+  --imrl-highlight: #F7EFE2;
   --imrl-max-width: 1440px;
-  --imrl-radius: 6px;
+  --imrl-radius: 8px;
 }
 
 
@@ -72,18 +75,23 @@
    3. Global Typography and Background
    ========================================================== */
 
+html, html[data-theme="dark"] {
+  --global-bg-color: var(--imrl-background);
+  --global-text-color: var(--imrl-text);
+  --global-border-color: var(--imrl-border);
+  --global-link-color: var(--imrl-primary);
+  --global-link-color-hover: var(--imrl-accent-dark);
+  --global-link-color-visited: var(--imrl-primary);
+  background-color: var(--imrl-background);
+}
+
 html {
   font-size: 16px;
   scroll-behavior: smooth;
 }
 
 body {
-  font-family:
-    "Inter",
-    "Helvetica Neue",
-    Arial,
-    sans-serif;
-
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
   background-color: var(--imrl-background);
   color: var(--imrl-text);
   line-height: 1.7;
@@ -96,12 +104,7 @@ body {
   box-sizing: border-box;
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
+h1, h2, h3, h4, h5, h6 {
   color: var(--imrl-dark);
   font-weight: 650;
   line-height: 1.35;
@@ -135,7 +138,7 @@ a:visited {
 }
 
 a:hover {
-  color: var(--imrl-dark);
+  color: var(--imrl-accent-dark);
 }
 
 a:focus-visible,
@@ -156,9 +159,8 @@ hr {
    ========================================================== */
 
 .masthead {
-  background-color: var(--imrl-dark);
+  background-color: var(--imrl-band);
   border-bottom: 3px solid var(--imrl-accent);
-  box-shadow: 0 2px 8px rgba(0, 39, 84, 0.08);
 }
 
 .masthead__inner-wrap {
@@ -170,8 +172,7 @@ hr {
 }
 
 .greedy-nav {
-  background-color: var(--imrl-dark);
-  min-height: 64px;
+  background-color: var(--imrl-band);
 }
 
 /* Website name and navigation links */
@@ -186,7 +187,7 @@ hr {
 
 .masthead a:hover,
 .greedy-nav a:hover {
-  color: var(--imrl-light-blue) !important;
+  color: var(--imrl-on-dark-muted) !important;
 }
 
 .masthead__menu-item--lg a,
@@ -210,7 +211,7 @@ hr {
 }
 
 .greedy-nav .hidden-links {
-  background-color: var(--imrl-dark);
+  background-color: var(--imrl-band);
   border: 1px solid rgba(255, 255, 255, 0.15);
   border-radius: var(--imrl-radius);
 }
@@ -285,20 +286,22 @@ hr {
 
 /* Page titles */
 
-.page__title {
-  color: var(--imrl-dark);
-  font-size: 2rem;
-  font-weight: 700;
-  margin-bottom: 1.5rem;
+.archive h2,
+.page__content h2 {
+  position: relative;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--imrl-border);
 }
 
-/* Section headings */
-
-.page__content h2,
-.archive h2 {
-  color: var(--imrl-dark);
-  border-bottom: 1px solid var(--imrl-border);
-  padding-bottom: 0.6rem;
+.archive h2::after,
+.page__content h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 64px;
+  height: 4px;
+  background-color: var(--imrl-accent);
 }
 
 
@@ -335,33 +338,24 @@ video {
    ========================================================== */
 
 .imrl-btn,
-a.imrl-btn,
-.btn--primary {
+.btn--primary,
+a.imrl-btn {
   display: inline-block;
-  background-color: var(--imrl-primary);
+  background-color: var(--imrl-accent-dark);
   color: #FFFFFF !important;
-
   padding: 12px 24px;
-  border: 1px solid var(--imrl-primary);
+  border: 1px solid var(--imrl-accent-dark);
   border-radius: var(--imrl-radius);
-
   font-size: 0.9rem;
   font-weight: 600;
-  line-height: 1.5;
-  text-align: center;
   text-decoration: none !important;
-
-  transition:
-    background-color 0.2s ease,
-    box-shadow 0.2s ease;
 }
 
 .imrl-btn:hover,
 .btn--primary:hover {
-  background-color: var(--imrl-dark);
-  border-color: var(--imrl-dark);
+  background-color: var(--imrl-band);
+  border-color: var(--imrl-band);
   color: #FFFFFF !important;
-  box-shadow: 0 3px 8px rgba(0, 39, 84, 0.12);
 }
 
 .imrl-btn-outline,
@@ -415,7 +409,7 @@ a.imrl-btn-outline {
 }
 
 .imrl-hero-dark {
-  background-color: var(--imrl-dark);
+  background-color: var(--imrl-band);
   color: #FFFFFF;
   padding: 3rem 2rem;
   border-radius: var(--imrl-radius);
@@ -426,7 +420,7 @@ a.imrl-btn-outline {
 }
 
 .imrl-hero-dark .imrl-hero-subtitle {
-  color: var(--imrl-light-blue);
+  color: var(--imrl-on-dark-muted);
 }
 
 
@@ -445,7 +439,7 @@ a.imrl-btn-outline {
   min-width: 0;
   background-color: var(--imrl-surface);
   border: 1px solid var(--imrl-border);
-  border-top: 4px solid var(--imrl-primary);
+  border-top: 4px solid var(--imrl-accent);
   border-radius: var(--imrl-radius);
   padding: 1.5rem;
 
@@ -455,7 +449,7 @@ a.imrl-btn-outline {
 }
 
 .imrl-card:hover {
-  box-shadow: 0 5px 16px rgba(0, 39, 84, 0.08);
+  box-shadow: 0 5px 16px rgba(16, 59, 45, 0.08);
   transform: translateY(-2px);
 }
 
@@ -501,7 +495,7 @@ a.imrl-btn-outline {
 }
 
 .imrl-news-date {
-  color: var(--imrl-primary);
+  color: var(--imrl-accent-dark);
   font-size: 0.85rem;
   font-weight: 700;
   text-transform: uppercase;
@@ -517,8 +511,6 @@ a.imrl-btn-outline {
   color: var(--imrl-primary);
   font-size: 1.05rem;
   font-weight: 650;
-  line-height: 1.4;
-  margin: 0 0 6px;
 }
 
 .imrl-news-title a {
@@ -553,7 +545,7 @@ a.imrl-btn-outline {
   padding: 1.5rem 1rem;
   text-align: center;
 
-  background-color: #FFFFFF;
+  background-color: var(--imrl-surface);
   border: 1px solid var(--imrl-border);
   border-radius: var(--imrl-radius);
 }
@@ -625,12 +617,12 @@ a.imrl-btn-outline {
    ========================================================== */
 
 .imrl-section-dark {
-  background-color: var(--imrl-dark);
+  background-color: var(--imrl-band);
   color: #FFFFFF;
-
   padding: 2.5rem;
   margin: 2.5rem 0;
   border-radius: var(--imrl-radius);
+  border-top: 4px solid var(--imrl-accent);
 }
 
 .imrl-section-dark h1,
@@ -651,18 +643,18 @@ a.imrl-btn-outline {
 }
 
 .imrl-section-dark a {
-  color: var(--imrl-light-blue);
+  color: var(--imrl-on-dark-muted);
 }
 
 .imrl-section-dark .imrl-btn {
   background-color: #FFFFFF;
-  color: var(--imrl-dark) !important;
+  color: var(--imrl-band) !important;
   border-color: #FFFFFF;
 }
 
 .imrl-section-dark .imrl-btn:hover {
-  background-color: var(--imrl-light-blue);
-  border-color: var(--imrl-light-blue);
+  background-color: var(--imrl-on-dark-muted);
+  border-color: var(--imrl-on-dark-muted);
 }
 
 .imrl-section-dark .imrl-btn-outline {
@@ -672,6 +664,22 @@ a.imrl-btn-outline {
 
 .imrl-section-dark .imrl-btn-outline:hover {
   background-color: rgba(255, 255, 255, 0.1);
+}
+
+.imrl-section-accent {
+  background-color: var(--imrl-highlight);
+  color: var(--imrl-text);
+  padding: 2.5rem;
+  margin: 2.5rem 0;
+  border-radius: var(--imrl-radius);
+  border-left: 6px solid var(--imrl-accent);
+}
+
+.archive .imrl-section-accent h2,
+.page__content .imrl-section-accent h2 {
+  color: var(--imrl-dark);
+  border-bottom: none;
+  margin-top: 0;
 }
 
 
@@ -686,7 +694,7 @@ a.imrl-btn-outline {
 
 .page__content thead,
 .archive thead {
-  background-color: var(--imrl-dark);
+  background-color: var(--imrl-band);
   color: #FFFFFF;
 }
 
@@ -712,10 +720,9 @@ a.imrl-btn-outline {
    ========================================================== */
 
 .page__footer {
-  background-color: var(--imrl-dark);
+  background-color: var(--imrl-band);
   color: #FFFFFF;
   border-top: 3px solid var(--imrl-accent);
-  margin-top: 4rem;
 }
 
 .page__footer footer {
@@ -731,12 +738,12 @@ a.imrl-btn-outline {
 }
 
 .page__footer a:hover {
-  color: var(--imrl-light-blue) !important;
+  color: var(--imrl-on-dark-muted) !important;
 }
 
 .page__footer-follow,
 .page__footer-copyright {
-  color: #DCE8F2;
+  color: var(--imrl-on-dark-muted);
 }
 
 .page__footer i,
@@ -750,46 +757,29 @@ a.imrl-btn-outline {
    ========================================================== */
 
 html[data-theme="dark"] {
-  --imrl-primary: #91C9EF;
-  --imrl-dark: #BEE7F9;
-
-  --imrl-background: #121820;
-  --imrl-surface: #1C2733;
-  --imrl-text: #E6EDF5;
-  --imrl-muted: #A9B8CA;
-  --imrl-border: #354659;
-}
-
-html[data-theme="dark"] .masthead,
-html[data-theme="dark"] .greedy-nav,
-html[data-theme="dark"] .greedy-nav .hidden-links,
-html[data-theme="dark"] .page__footer,
-html[data-theme="dark"] .imrl-section-dark,
-html[data-theme="dark"] .imrl-hero-dark {
-  background-color: #002754;
+  --imrl-primary: #B5D2BF;
+  --imrl-dark: #DFE8D9;
+  --imrl-accent: #E39468;
+  --imrl-accent-dark: #E7A681;
+  --imrl-background: #18251F;
+  --imrl-surface: #24352B;
+  --imrl-text: #F0E9DD;
+  --imrl-muted: #C0C5B6;
+  --imrl-border: #45594B;
+  --imrl-highlight: #342C25;
 }
 
 html[data-theme="dark"] .imrl-btn,
 html[data-theme="dark"] .btn--primary {
-  background-color: #005493;
-  border-color: #005493;
+  background-color: #A95532;
+  border-color: #A95532;
 }
 
-html[data-theme="dark"] .imrl-section-dark .imrl-btn {
-  background-color: #FFFFFF;
-  color: #002754 !important;
-  border-color: #FFFFFF;
+html[data-theme="dark"] .imrl-btn:hover,
+html[data-theme="dark"] .btn--primary:hover {
+  background-color: var(--imrl-band);
+  border-color: var(--imrl-band);
 }
-
-html[data-theme="dark"] .imrl-sponsor {
-  background-color: var(--imrl-surface);
-}
-
-html[data-theme="dark"] .page__content thead,
-html[data-theme="dark"] .archive thead {
-  background-color: #002754;
-}
-
 
 /* ==========================================================
    17. Responsive Layout
@@ -936,15 +926,15 @@ html[data-theme="dark"] .archive thead {
    ========================================================== */
 
 html body .masthead {
-  --global-bg-color: #002754;
+  --global-bg-color: var(--imrl-band);
   --global-masthead-link-color: #FFFFFF;
-  --global-masthead-link-color-hover: #BEE7F9;
-  --global-base-color: #002754;
-  --global-border-color: #F5AA1C;
+  --global-masthead-link-color-hover: var(--imrl-on-dark-muted);
+  --global-base-color: var(--imrl-band);
+  --global-border-color: var(--imrl-accent);
   --global-text-color: #FFFFFF;
 
-  background-color: #002754 !important;
-  border-bottom: 3px solid #F5AA1C;
+  background-color: var(--imrl-band) !important;
+  border-bottom: 3px solid var(--imrl-accent);
   color: #FFFFFF;
 }
 
@@ -953,7 +943,7 @@ html body .masthead .masthead__menu,
 html body .masthead #site-nav,
 html body .masthead .visible-links,
 html body .masthead .masthead__menu-item {
-  background-color: #002754 !important;
+  background-color: var(--imrl-band) !important;
   background-image: none !important;
 }
 
@@ -964,20 +954,20 @@ html body .masthead a:visited {
 }
 
 html body .masthead a:hover {
-  color: #BEE7F9 !important;
+  color: var(--imrl-on-dark-muted) !important;
 }
 
 html body .masthead .hidden-links {
-  background-color: #002754 !important;
-  border: 1px solid #345475;
+  background-color: var(--imrl-band) !important;
+  border: 1px solid #426451;
 }
 
 html body .masthead .hidden-links::after {
-  border-bottom-color: #002754;
+  border-bottom-color: var(--imrl-band);
 }
 
 html body .masthead button {
-  background-color: #002754 !important;
+  background-color: var(--imrl-band) !important;
   color: #FFFFFF !important;
 }
 
@@ -1012,8 +1002,8 @@ html body .masthead svg {
    ========================================================== */
 
 .imrl-research-page {
-  --research-navy: #002754;
-  --research-accent: #F5AA1C;
+  --research-band: var(--imrl-band);
+  --research-accent: var(--imrl-accent);
 }
 
 .imrl-research-page [id] {
@@ -1021,13 +1011,14 @@ html body .masthead svg {
 }
 
 .imrl-research-page .imrl-research-intro {
-  background-color: var(--research-navy);
+  background-color: var(--research-band);
+  color: var(--imrl-on-dark);
   margin-top: 0;
   padding: clamp(1.5rem, 4vw, 3rem);
 }
 
 .imrl-research-page .imrl-research-eyebrow {
-  color: #BEE7F9;
+  color: var(--imrl-on-dark-muted);
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -1199,11 +1190,11 @@ html body .masthead svg {
 
 /* IMRL People page — append to assets/css/main.scss */
 .imrl-team {
-  --team-heading: var(--imrl-dark, #002754);
-  --team-link: var(--imrl-primary, #005493);
-  --team-muted: var(--imrl-muted, #64748b);
-  --team-border: var(--imrl-border, #d8e0e8);
-  --team-surface: var(--imrl-surface, #f4f7fa);
+  --team-heading: var(--imrl-dark);
+  --team-link: var(--imrl-primary);
+  --team-muted: var(--imrl-muted);
+  --team-border: var(--imrl-border);
+  --team-surface: var(--imrl-surface);
 }
 .imrl-team .imrl-team-intro { max-width: 78ch; margin: 0 0 1.5rem; }
 .imrl-team .imrl-team-section { margin: 2.5rem 0 3rem; }
@@ -1297,27 +1288,27 @@ html body .masthead svg {
   .imrl-team .imrl-team-grid--alumni { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem .8rem; }
 }
 
-/* Light Blue Highlight Section */
+/* Warm Highlight Section (legacy class supported) */
 
 .imrl-section-light {
-  background-color: #EAF2F8;
+  background-color: var(--imrl-highlight);
   color: var(--imrl-text);
   padding: 2.5rem;
   margin: 2.5rem 0;
   border-radius: 8px;
-  border-left: 5px solid #005493;
+  border-left: 5px solid var(--imrl-accent);
 }
 
 .archive .imrl-section-light h2,
 .page__content .imrl-section-light h2 {
-  color: #002754;
+  color: var(--imrl-dark);
   border-bottom: none;
   padding-bottom: 0;
   margin-top: 0;
 }
 
 .imrl-section-light h3 {
-  color: #002754;
+  color: var(--imrl-dark);
   margin-top: 1.4rem;
   margin-bottom: 0.5rem;
 }
@@ -1345,4 +1336,43 @@ html[data-theme="dark"] .imrl-section-light {
 html[data-theme="dark"] .imrl-section-light h2,
 html[data-theme="dark"] .imrl-section-light h3 {
   color: var(--imrl-dark);
+}
+
+/* Final component contrast and compatibility */
+.archive .imrl-section-dark h2::after,
+.archive .imrl-section-light h2::after,
+.archive .imrl-section-accent h2::after,
+.archive .imrl-section-gold h2::after,
+.archive .imrl-research-intro h2::after,
+.page__content .imrl-section-dark h2::after,
+.page__content .imrl-section-light h2::after,
+.page__content .imrl-section-accent h2::after,
+.page__content .imrl-section-gold h2::after,
+.page__content .imrl-research-intro h2::after { display: none; }
+
+.imrl-section-gold {
+  background: var(--imrl-highlight);
+  color: var(--imrl-text);
+  border-top: 4px solid var(--imrl-accent);
+  padding: 2.5rem;
+  margin: 2.5rem 0;
+  border-radius: var(--imrl-radius);
+}
+.archive .imrl-section-gold h2,
+.page__content .imrl-section-gold h2 { border: 0; padding: 0; margin-top: 0; }
+.imrl-section-dark a:visited,
+.imrl-section-dark a:hover { color: var(--imrl-on-dark-muted); }
+.imrl-section-dark .imrl-btn-outline,
+.imrl-research-links .imrl-btn-outline { color: #FFFFFF; }
+.imrl-section-dark .imrl-btn-outline:visited,
+.imrl-research-links .imrl-btn-outline:visited { color: #FFFFFF; }
+.imrl-section-dark .imrl-btn-outline:hover,
+.imrl-research-links .imrl-btn-outline:hover { background: rgba(255,255,255,.12); }
+.imrl-team .imrl-team-section > h2 { border-bottom-color: var(--imrl-border); }
+.imrl-research-page .imrl-theme-index,
+.imrl-research-page .imrl-project-theme { color: var(--imrl-accent-dark); }
+.imrl-section-accent h2, .imrl-section-light h2 { padding-bottom: 0; }
+.imrl-section-accent p:last-child, .imrl-section-gold p:last-child { margin-bottom: 0; }
+@media (max-width: 600px) {
+  .imrl-section-accent, .imrl-section-gold { padding: 1.5rem; }
 }

@@ -14,7 +14,7 @@ redirect_from:
 
 <div class="imrl-hero">
   <img class="imrl-logo"
-       src="{{ '/images/logo.png' | relative_url }}"
+       src="{{ '/images/logo-green.png' | relative_url }}"
        alt="Intelligent Mobility and Robotics Lab">
   <h1>Grounding Intelligence in the Physical World.</h1>
 </div>
@@ -164,14 +164,4 @@ The **Intelligent Mobility and Robotics Lab (IMRL)** advances research in Physic
     </div>
   </div>
 
-</div>
-
-
-<!-- Visitor Map -->
-
-<div class="imrl-visitor-map">
-  <script type="text/javascript"
-          id="mapmyvisitors"
-          src="https://mapmyvisitors.com/map.js?d=ehCgZ2wvmxoAOJJjRVAfeO_x2ngmSIHoTpTIfRugkaw&cl=ffffff&w=a">
-  </script>
 </div>

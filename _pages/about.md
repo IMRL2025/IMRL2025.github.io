@@ -27,7 +27,7 @@ The **Intelligent Mobility and Robotics Lab (IMRL)** advances research in Physic
 
 <!-- Join Our Lab -->
 
-<div class="imrl-section-light">
+<div class="imrl-section-accent">
 
   <h2>Join Our Lab</h2>
 

@@ -174,8 +174,8 @@ The **Intelligent Mobility and Robotics Lab (IMRL)** advances research in Physic
     <div class="imrl-join-item">
       <h3><span>03</span> Undergraduate Research Assistants</h3>
       <p>
-        Research opportunities may involve robotic platform development,
-        computer vision, embedded systems, and experimental testing.
+        Research opportunities involve robotic platform development,
+        computer vision, embedded systems, optimal control, system dynamics, mechanical design, and experimental testing.
       </p>
     </div>
     <div class="imrl-join-inclusion">

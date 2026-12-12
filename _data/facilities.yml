@@ -1,13 +1,13 @@
 platforms:
-  - title: "Multi-Robot Experimental Testbed"
-    description: "A scaled three-vehicle platooning testbed for experimental research on cooperative autonomy, human–robot interaction, and multi-vehicle coordination and control; check more [technical details here](https://arxiv.org/abs/2604.25963)."
+  - title: "Scaled Three-Vehicle Platooning Testbed"
+    description: "For experimental research on cooperative autonomy, human-robot interaction, and multi-vehicle coordination and control; see more [technical details here](https://arxiv.org/abs/2604.25963)."
     image: "/images/facilities/3-car-testbed.jpg"
     alt: "IMRL's three ground robotic vehicles used for cooperative autonomy research"
     specifications:
       - label: "Onboard Computing"
         value: "NVIDIA Jetson Orin NX (16 GB)"
       - label: "Sensors"
-        value: "3D LiDAR, stereo camera, IMU, and wheel encoders"
+        value: "3D LiDAR, stereo camera, GNSS, IMU, and wheel encoders"
 
 computing:
   - title: "Workstations for Graduate Students"

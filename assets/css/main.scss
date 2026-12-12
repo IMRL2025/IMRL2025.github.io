@@ -1758,3 +1758,85 @@ html[data-theme="dark"] .imrl-facilities .imrl-fac-future {
     grid-template-columns: 1fr;
   }
 }
+
+/* ==========================================================
+   Facilities — Computing Resources
+   ========================================================== */
+
+/* Full-width computing cards */
+
+.imrl-facilities #computing-resources + .imrl-fac-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+/* Multiple images */
+
+.imrl-facilities .imrl-fac-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.imrl-facilities .imrl-fac-photo {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.imrl-facilities .imrl-fac-photo a {
+  display: block;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.imrl-facilities .imrl-fac-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  object-position: center;
+  margin: 0;
+  transition: transform 0.25s ease;
+}
+
+.imrl-facilities .imrl-fac-photo a:hover img {
+  transform: scale(1.03);
+}
+
+/* Single image */
+
+.imrl-facilities .imrl-fac-photo:only-child {
+  grid-column: 1 / -1;
+}
+
+/* Tablet */
+
+@media screen and (max-width: 768px) {
+  .imrl-facilities .imrl-fac-photo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+
+@media screen and (max-width: 480px) {
+  .imrl-facilities .imrl-fac-photo-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .imrl-facilities .imrl-fac-photo img {
+    transition: none;
+  }
+
+  .imrl-facilities .imrl-fac-photo a:hover img {
+    transform: none;
+  }
+}

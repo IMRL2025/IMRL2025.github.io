@@ -1562,3 +1562,149 @@ html body .masthead .imrl-brand span {
   letter-spacing: 0.04em;
   margin: 0;
 }
+
+/* ==========================================================
+   IMRL Facilities
+   ========================================================== */
+.imrl-facilities {
+  --fac-accent-text: var(--imrl-accent-dark, #A95532);
+  width: 100%;
+  min-width: 0;
+}
+
+.imrl-facilities .imrl-fac-intro {
+  color: var(--imrl-muted, #6A675F);
+  max-width: 85ch;
+  line-height: 1.7;
+}
+
+.imrl-facilities .imrl-fac-section { margin: 2.5rem 0; }
+
+.imrl-facilities .imrl-fac-feature,
+.imrl-facilities .imrl-fac-card {
+  min-width: 0;
+  background: var(--imrl-surface, #FBF8F2);
+  border: 1px solid var(--imrl-border, #DDD2C2);
+  border-radius: var(--imrl-radius, 8px);
+  overflow: hidden;
+}
+
+.imrl-facilities .imrl-fac-feature--media {
+  display: grid;
+  grid-template-columns: minmax(0, 42fr) minmax(0, 58fr);
+  align-items: center;
+}
+
+.imrl-facilities .imrl-fac-feature-body,
+.imrl-facilities .imrl-fac-card-body {
+  min-width: 0;
+  padding: clamp(1.2rem, 2.4vw, 2rem);
+}
+
+.imrl-facilities h3 {
+  color: var(--imrl-dark, #103B2D);
+  margin: 0 0 .7rem;
+  line-height: 1.35;
+}
+
+.imrl-facilities .imrl-fac-feature h3 { font-size: 1.4rem; }
+.imrl-facilities .imrl-fac-card h3 { font-size: 1.15rem; }
+.imrl-facilities .imrl-fac-feature p,
+.imrl-facilities .imrl-fac-card p,
+.imrl-facilities .imrl-fac-future p,
+.imrl-facilities li {
+  font-size: .95rem;
+  line-height: 1.65;
+  color: var(--imrl-text, #2F2B27);
+}
+
+.imrl-facilities .imrl-fac-media {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.imrl-facilities .imrl-fac-media a { display: block; }
+.imrl-facilities .imrl-fac-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border-radius: 0;
+}
+
+/* Preserve equipment geometry in the large photo; crop smaller thumbnails. */
+.imrl-facilities .imrl-fac-card .imrl-fac-media img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+}
+
+.imrl-facilities .imrl-fac-specs { margin: 1rem 0 0; }
+.imrl-facilities .imrl-fac-specs > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: .7rem;
+  border-top: 1px solid var(--imrl-border, #DDD2C2);
+  padding: .6rem 0;
+  font-size: .86rem;
+  line-height: 1.5;
+}
+.imrl-facilities .imrl-fac-specs dt {
+  color: var(--imrl-muted, #6A675F);
+  font-weight: 600;
+  margin: 0;
+}
+.imrl-facilities .imrl-fac-specs dd {
+  color: var(--imrl-text, #2F2B27);
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.imrl-facilities .imrl-fac-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.3rem;
+  align-items: stretch;
+}
+.imrl-facilities .imrl-fac-card ul,
+.imrl-facilities .imrl-fac-future ul {
+  padding-left: 1.15rem;
+  margin: 0;
+}
+.imrl-facilities li::marker { color: var(--fac-accent-text); }
+
+.imrl-facilities .imrl-fac-future {
+  background: #EED8C8;
+  border-left: 4px solid var(--imrl-accent, #C96B3C);
+  border-radius: var(--imrl-radius, 8px);
+  padding: clamp(1.2rem, 2.5vw, 2rem);
+  margin: 2.5rem 0 1.5rem;
+}
+.imrl-facilities .imrl-fac-future h2 {
+  margin: 0 0 .8rem;
+  padding: 0;
+  border: 0;
+  color: var(--imrl-dark, #103B2D);
+}
+.imrl-facilities .imrl-fac-future h2::after { display: none; }
+.imrl-facilities .imrl-fac-feature + .imrl-fac-feature { margin-top: 1.25rem; }
+.imrl-facilities .imrl-fac-future p { margin: 0 0 .85rem; }
+
+html[data-theme="dark"] .imrl-facilities {
+  --fac-accent-text: #E3A17C;
+}
+html[data-theme="dark"] .imrl-facilities .imrl-fac-future {
+  background: var(--imrl-surface, #26382F);
+}
+
+@media screen and (max-width: 850px) {
+  .imrl-facilities .imrl-fac-feature--media { grid-template-columns: minmax(0, 1fr); }
+}
+@media screen and (max-width: 600px) {
+  .imrl-facilities .imrl-fac-grid,
+  .imrl-facilities .imrl-fac-specs > div { grid-template-columns: minmax(0, 1fr); }
+  .imrl-facilities .imrl-fac-specs > div { gap: .2rem; }
+}

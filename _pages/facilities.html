@@ -46,9 +46,30 @@ classes: wide
     <div class="imrl-fac-grid">
       {% for item in facilities.computing %}
       <article class="imrl-fac-card">
-        {% if item.image and item.image != '' and assets contains item.image %}
+        {% if item.images and item.images.size > 0 %}
+        <div class="imrl-fac-photo-grid">
+          {% for photo in item.images %}
+          {% if assets contains photo %}
+          <figure class="imrl-fac-photo">
+            <a href="{{ photo | relative_url }}"
+              target="_blank" rel="noopener">
+              <img src="{{ photo | relative_url }}"
+                alt="{{ item.title | escape }}"
+                loading="lazy"
+                decoding="async">
+            </a>
+          </figure>
+          {% endif %}
+          {% endfor %}
+        </div>
+        {% elsif item.image and item.image != '' and assets contains item.image %}
         <figure class="imrl-fac-media">
-          <a href="{{ item.image | relative_url }}"><img src="{{ item.image | relative_url }}" alt="{{ item.alt | default: item.title | escape }}" loading="lazy" decoding="async"></a>
+          <a href="{{ item.image | relative_url }}">
+            <img src="{{ item.image | relative_url }}"
+              alt="{{ item.alt | default: item.title | escape }}"
+              loading="lazy"
+              decoding="async">
+          </a>
         </figure>
         {% endif %}
         <div class="imrl-fac-card-body">

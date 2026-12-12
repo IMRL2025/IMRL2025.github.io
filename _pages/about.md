@@ -38,15 +38,13 @@ The **Intelligent Mobility and Robotics Lab (IMRL)** advances research in Physic
     <div class="imrl-news-category">Academic Service</div>
   </div>
   <div>
-    <div class="imrl-news-title">Associate Editor Appointment — <em>SAE International Journal of Vehicle Dynamics, Stability, and NVH</em></div>
+    <div class="imrl-news-title">Associate Editor Appointment of the <em>SAE International Journal of Vehicle Dynamics, Stability, and NVH</em></div>
     <p class="imrl-news-content">
       Dr. Yukun Lu, Director of IMRL, has been appointed as an
       Associate Editor of the
       <a href="https://www.sae.org/periodicals/sae-international-journal-vehicle-dynamics-stability-nvh-sae-jrnl-00010"
-         target="_blank" rel="noopener noreferrer">
-        <em>SAE International Journal of Vehicle Dynamics, Stability, and NVH</em></a>,
-      contributing to the advancement of research in vehicle dynamics,
-      intelligent control, and advanced vehicle technologies.
+         target="_blank" rel="noopener noreferrer"><em>SAE International Journal of Vehicle Dynamics, Stability, and NVH</em></a>,
+      contributing to the advancement of research in vehicle dynamics, intelligent control, and advanced vehicle technologies.
     </p>
   </div>
 </div>
@@ -57,7 +55,7 @@ The **Intelligent Mobility and Robotics Lab (IMRL)** advances research in Physic
     <div class="imrl-news-category">Academic Service</div>
   </div>
   <div>
-    <div class="imrl-news-title">Associate Editor Appointment — <em>Control Engineering Practice</em></div>
+    <div class="imrl-news-title">Associate Editor Appointment of <em>Control Engineering Practice</em></div>
     <p class="imrl-news-content">
       Dr. Yukun Lu, Director of IMRL, has been appointed as an
       Associate Editor of
@@ -92,7 +90,7 @@ The **Intelligent Mobility and Robotics Lab (IMRL)** advances research in Physic
     <div class="imrl-news-category">Academic Service</div>
   </div>
   <div>
-    <div class="imrl-news-title">Associate Editor Appointment — Transactions of the Canadian Society for Mechanical Engineering</div>
+    <div class="imrl-news-title">Associate Editor Appointment of the Transactions of the Canadian Society for Mechanical Engineering</div>
     <p class="imrl-news-content">
       Dr. Yukun Lu, Director of IMRL, has been appointed as an
       Associate Editor of the

@@ -1708,3 +1708,53 @@ html[data-theme="dark"] .imrl-facilities .imrl-fac-future {
   .imrl-facilities .imrl-fac-specs > div { grid-template-columns: minmax(0, 1fr); }
   .imrl-facilities .imrl-fac-specs > div { gap: .2rem; }
 }
+/* Facilities — Multiple Images */
+
+.imrl-facilities .imrl-fac-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  padding: 1rem;
+}
+
+.imrl-facilities .imrl-fac-photo {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.imrl-fac-photo a {
+  display: block;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.imrl-facilities .imrl-fac-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+  margin: 0;
+  transition: transform 0.25s ease;
+}
+
+.imrl-fac-photo a:hover img {
+  transform: scale(1.03);
+}
+
+/* Single image occupies the full row */
+
+.imrl-fac-photo:only-child {
+  grid-column: 1 / -1;
+}
+
+/* Mobile layout */
+
+@media screen and (max-width: 600px) {
+  .imrl-facilities .imrl-fac-photo-grid {
+    grid-template-columns: 1fr;
+  }
+}

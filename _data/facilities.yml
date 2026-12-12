@@ -1,6 +1,6 @@
 platforms:
   - title: "Multi-Robot Experimental Testbed"
-    description: "A scaled three-vehicle platooning testbed for experimental research on cooperative autonomy, human–robot interaction, and multi-vehicle coordination and control. [Technical details](https://arxiv.org/abs/2604.25963)."
+    description: "A scaled three-vehicle platooning testbed for experimental research on cooperative autonomy, human–robot interaction, and multi-vehicle coordination and control; check more [technical details here](https://arxiv.org/abs/2604.25963)."
     image: "/images/facilities/3-car-testbed.jpg"
     alt: "IMRL's three ground robotic vehicles used for cooperative autonomy research"
     specifications:

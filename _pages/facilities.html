@@ -204,29 +204,27 @@ classes: wide
   </section>
 
 
-  <!-- More to Arrive -->
+ <!-- Upcoming Equipment -->
 
-  <section class="imrl-fac-future"
-           aria-labelledby="more-to-arrive">
+<section class="imrl-fac-future"
+         aria-labelledby="upcoming-equipment">
 
-    <h2 id="more-to-arrive">More to Arrive</h2>
+  <h2 id="upcoming-equipment">Upcoming Equipment</h2>
 
-    {% if facilities.future.description and facilities.future.description != '' %}
-      {{ facilities.future.description | markdownify }}
-    {% endif %}
+  {% if facilities.future.description and facilities.future.description != '' %}
+    {{ facilities.future.description | markdownify }}
+  {% endif %}
 
-    {% if facilities.future.items and facilities.future.items.size > 0 %}
+  {% if facilities.future.items and facilities.future.items.size > 0 %}
 
     <ul>
-
       {% for item in facilities.future.items %}
         <li>{{ item | escape }}</li>
       {% endfor %}
-
     </ul>
 
-    {% endif %}
+  {% endif %}
 
-  </section>
+</section>
 
 </div>

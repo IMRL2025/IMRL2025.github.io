@@ -11,89 +11,222 @@ classes: wide
 {% assign assets = site.static_files | map: 'path' %}
 
 <div class="imrl-facilities">
-  <p class="imrl-fac-intro">Our research infrastructure supports the development, integration, and experimental validation of intelligent robotic systems.</p>
 
-  <section class="imrl-fac-section" aria-labelledby="available-platforms">
+  <p class="imrl-fac-intro">
+    Our research infrastructure supports the development,
+    integration, and experimental validation of intelligent
+    robotic systems.
+  </p>
+
+  <!-- Available Platforms -->
+
+  <section class="imrl-fac-section"
+           aria-labelledby="available-platforms">
+
     <h2 id="available-platforms">Available Platforms</h2>
+
     {% for platform in facilities.platforms %}
+
       {% assign has_image = false %}
+
       {% if platform.image and platform.image != '' and assets contains platform.image %}
         {% assign has_image = true %}
       {% endif %}
+
       <article class="imrl-fac-feature{% if has_image %} imrl-fac-feature--media{% endif %}">
+
         {% if has_image %}
         <figure class="imrl-fac-media">
-          <a href="{{ platform.image | relative_url }}"><img src="{{ platform.image | relative_url }}" alt="{{ platform.alt | default: platform.title | escape }}" loading="lazy" decoding="async"></a>
-        </figure>
-        {% endif %}
-        <div class="imrl-fac-feature-body">
-          <h3>{{ platform.title | escape }}</h3>
-          <p>{{ platform.description | escape }}</p>
-          {% if platform.specifications and platform.specifications.size > 0 %}
-          <dl class="imrl-fac-specs">
-            {% for spec in platform.specifications %}
-            <div><dt>{{ spec.label | escape }}</dt><dd>{{ spec.value | escape }}</dd></div>
-            {% endfor %}
-          </dl>
-          {% endif %}
-        </div>
-      </article>
-    {% endfor %}
-  </section>
+          <a href="{{ platform.image | relative_url }}"
+             target="_blank" rel="noopener">
 
-  <section class="imrl-fac-section" aria-labelledby="computing-resources">
-    <h2 id="computing-resources">Computing Resources</h2>
-    <div class="imrl-fac-grid">
-      {% for item in facilities.computing %}
-      <article class="imrl-fac-card">
-        {% if item.images and item.images.size > 0 %}
-        <div class="imrl-fac-photo-grid">
-          {% for photo in item.images %}
-          {% if assets contains photo %}
-          <figure class="imrl-fac-photo">
-            <a href="{{ photo | relative_url }}"
-              target="_blank" rel="noopener">
-              <img src="{{ photo | relative_url }}"
-                alt="{{ item.title | escape }}"
-                loading="lazy"
-                decoding="async">
-            </a>
-          </figure>
-          {% endif %}
-          {% endfor %}
-        </div>
-        {% elsif item.image and item.image != '' and assets contains item.image %}
-        <figure class="imrl-fac-media">
-          <a href="{{ item.image | relative_url }}">
-            <img src="{{ item.image | relative_url }}"
-              alt="{{ item.alt | default: item.title | escape }}"
-              loading="lazy"
-              decoding="async">
+            <img src="{{ platform.image | relative_url }}"
+                 alt="{{ platform.alt | default: platform.title | escape }}"
+                 loading="lazy"
+                 decoding="async">
+
           </a>
         </figure>
         {% endif %}
-        <div class="imrl-fac-card-body">
-          <h3>{{ item.title | escape }}</h3>
-          <p>{{ item.description | escape }}</p>
-          {% if item.items and item.items.size > 0 %}
-          <ul>
-            {% for detail in item.items %}<li>{{ detail | escape }}</li>{% endfor %}
-          </ul>
+
+        <div class="imrl-fac-feature-body">
+
+          <h3>{{ platform.title | escape }}</h3>
+
+          {% if platform.description and platform.description != '' %}
+            {{ platform.description | markdownify }}
           {% endif %}
+
+          {% if platform.specifications and platform.specifications.size > 0 %}
+
+          <dl class="imrl-fac-specs">
+
+            {% for spec in platform.specifications %}
+            <div>
+              <dt>{{ spec.label | escape }}</dt>
+              <dd>{{ spec.value | escape }}</dd>
+            </div>
+            {% endfor %}
+
+          </dl>
+
+          {% endif %}
+
         </div>
+
       </article>
+
+    {% endfor %}
+
+  </section>
+
+
+  <!-- Computing Resources -->
+
+  <section class="imrl-fac-section"
+           aria-labelledby="computing-resources">
+
+    <h2 id="computing-resources">Computing Resources</h2>
+
+    <div class="imrl-fac-grid">
+
+      {% for item in facilities.computing %}
+
+      <article class="imrl-fac-card">
+
+        <!-- Multiple images -->
+
+        {% capture photo_markup %}
+
+          {% for photo in item.images %}
+
+            {% if assets contains photo %}
+
+            <figure class="imrl-fac-photo">
+
+              <a href="{{ photo | relative_url }}"
+                 target="_blank" rel="noopener">
+
+                <img src="{{ photo | relative_url }}"
+                     alt="{{ item.title | escape }} - Photo {{ forloop.index }}"
+                     loading="lazy"
+                     decoding="async">
+
+              </a>
+
+            </figure>
+
+            {% endif %}
+
+          {% endfor %}
+
+        {% endcapture %}
+
+        {% assign photo_markup = photo_markup | strip %}
+
+        {% if photo_markup != '' %}
+
+        <div class="imrl-fac-photo-grid">
+          {{ photo_markup }}
+        </div>
+
+        <!-- Single image fallback -->
+
+        {% elsif item.image and item.image != '' and assets contains item.image %}
+
+        <figure class="imrl-fac-media">
+
+          <a href="{{ item.image | relative_url }}"
+             target="_blank" rel="noopener">
+
+            <img src="{{ item.image | relative_url }}"
+                 alt="{{ item.alt | default: item.title | escape }}"
+                 loading="lazy"
+                 decoding="async">
+
+          </a>
+
+        </figure>
+
+        {% endif %}
+
+        <!-- Computing resource details -->
+
+        <div class="imrl-fac-card-body">
+
+          <h3>{{ item.title | escape }}</h3>
+
+          {% if item.description and item.description != '' %}
+            {{ item.description | markdownify }}
+          {% endif %}
+
+          <!-- Technical specifications -->
+
+          {% if item.specifications and item.specifications.size > 0 %}
+
+          <dl class="imrl-fac-specs">
+
+            {% for spec in item.specifications %}
+
+            <div>
+              <dt>{{ spec.label | escape }}</dt>
+              <dd>{{ spec.value | escape }}</dd>
+            </div>
+
+            {% endfor %}
+
+          </dl>
+
+          {% endif %}
+
+          <!-- Additional information -->
+
+          {% if item.items and item.items.size > 0 %}
+
+          <ul>
+
+            {% for detail in item.items %}
+              <li>{{ detail | escape }}</li>
+            {% endfor %}
+
+          </ul>
+
+          {% endif %}
+
+        </div>
+
+      </article>
+
       {% endfor %}
+
     </div>
+
   </section>
 
-  <section class="imrl-fac-future" aria-labelledby="more-to-arrive">
+
+  <!-- More to Arrive -->
+
+  <section class="imrl-fac-future"
+           aria-labelledby="more-to-arrive">
+
     <h2 id="more-to-arrive">More to Arrive</h2>
-    <p>{{ facilities.future.description | escape }}</p>
-    {% if facilities.future.items and facilities.future.items.size > 0 %}
-    <ul>
-      {% for item in facilities.future.items %}<li>{{ item | escape }}</li>{% endfor %}
-    </ul>
-    {% endif %}
-  </section>
-</div>
 
+    {% if facilities.future.description and facilities.future.description != '' %}
+      {{ facilities.future.description | markdownify }}
+    {% endif %}
+
+    {% if facilities.future.items and facilities.future.items.size > 0 %}
+
+    <ul>
+
+      {% for item in facilities.future.items %}
+        <li>{{ item | escape }}</li>
+      {% endfor %}
+
+    </ul>
+
+    {% endif %}
+
+  </section>
+
+</div>

@@ -3,7 +3,7 @@
 # The future section describes prospective capabilities, not confirmed deliveries.
 platforms:
 - title: Multi-Robot Experimental Testbed
-  description: A scaled three-vehicle platooning testbed for experimental research on cooperative autonomy, human–robot interaction, and multi-vehicle coordination and control. ([technical details](https://arxiv.org/abs/2604.25963)).
+  description: A scaled three-vehicle platooning testbed for experimental research on cooperative autonomy, human–robot interaction, and multi-vehicle coordination and control. (technical details: https://arxiv.org/abs/2604.25963).
   image: /images/facilities/3-car-testbed.jpg
   alt: IMRL's three ground cars used for cooperative autonomy research
   specifications:
@@ -13,15 +13,20 @@ platforms:
     value: 3D LiDAR, stereo camera, IMU, and wheel encoders
 computing:
 - title: Workstation for Graduate Students
-#  description: Onboard AI inference, perception, planning and robotic control.
   images:
       - "/images/facilities/Desktop-1.png"
       - "/images/facilities/Desktop-2.jpg"
       - "/images/facilities/Desktop-3.jpg"
-  alt: Workstation for Graduate Students
+- label: Machine 1
+  value: AMD Ryzen 7 9800X3D with NVIDIA GeForce RTX 5070 12GB
+- label: Machine 2
+  value: AMD Ryzen 9 9950X with NVIDIA GeForce RTX 5060 Ti 16GB
+- label: Machine 3
+  value: AMD Ryzen 9 9950X with NVIDIA GeForce RTX 5080 16GB
 future:
   description: 'Our research infrastructure continues to expand, with the following equipment currently being procured:'
   items:
   - AgileX PiPER H Robotic Arm
   - NVIDIA RTX PRO 6000 Blackwell
   - Electric Tracked Vehicle Platform
+  - MOZA R5 Pro Truck Driving Simulator

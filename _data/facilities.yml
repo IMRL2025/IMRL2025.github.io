@@ -1,6 +1,3 @@
-# Add new equipment under platforms or computing.
-# Image paths are optional; missing images are hidden automatically.
-# The future section describes prospective capabilities, not confirmed deliveries.
 platforms:
 - title: Multi-Robot Experimental Testbed
   description: A scaled three-vehicle platooning testbed for experimental research on cooperative autonomy, human–robot interaction, and multi-vehicle coordination and control. (technical details: https://arxiv.org/abs/2604.25963).

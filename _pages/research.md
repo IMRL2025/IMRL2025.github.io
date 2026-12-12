@@ -50,7 +50,7 @@ classes: wide
         <p class="imrl-theme-index">03 / INTERACT</p>
         <h3>Human-Robot Interaction and Shared Autonomy</h3>
         <p class="imrl-research-question">How can intelligent machines understand, assist, and collaborate with humans?</p>
-        <p>Studying how intelligent systems interpret human behaviour, communicate uncertainty, and adapt decisions to support safe, effective, and trustworthy human–robot collaboration.</p>
+        <p>Studying how intelligent systems interpret human behaviour, communicate uncertainty, and adapt decisions to support safe, effective, and trustworthy human-robot collaboration.</p>
         <ul>
           <li>Human behaviour and intention modelling</li>
           <li>Human-AI trust and uncertainty communication</li>

@@ -17,12 +17,13 @@ computing:
       - "/images/facilities/Desktop-1.png"
       - "/images/facilities/Desktop-2.jpg"
       - "/images/facilities/Desktop-3.jpg"
-- label: Machine 1
-  value: AMD Ryzen 7 9800X3D with NVIDIA GeForce RTX 5070 12GB
-- label: Machine 2
-  value: AMD Ryzen 9 9950X with NVIDIA GeForce RTX 5060 Ti 16GB
-- label: Machine 3
-  value: AMD Ryzen 9 9950X with NVIDIA GeForce RTX 5080 16GB
+  specifications:
+  - label: Machine 1
+    value: AMD Ryzen 7 9800X3D with NVIDIA GeForce RTX 5070 12GB
+  - label: Machine 2
+    value: AMD Ryzen 9 9950X with NVIDIA GeForce RTX 5060 Ti 16GB
+  - label: Machine 3
+    value: AMD Ryzen 9 9950X with NVIDIA GeForce RTX 5080 16GB
 future:
   description: 'Our research infrastructure continues to expand, with the following equipment currently being procured:'
   items:

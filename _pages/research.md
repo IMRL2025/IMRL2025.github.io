@@ -10,7 +10,7 @@ classes: wide
 <div class="imrl-research-page" markdown="0">
   <section class="imrl-section-dark imrl-research-intro" aria-label="Research vision">
     <h2>Intelligence for the Physical World</h2>
-    <p>Our research connects artificial intelligence with the principles of mechanics, system dynamics, and control to develop intelligent machines that can understand, reason about, interact with, and act in the physical world.</p>
+    <p>Our research connects AI with the principles of mechanics, system dynamics, and control to develop intelligent machines that can understand, reason about, interact with, and act in the physical world.</p>
     <p>We investigate how physical constraints, environmental uncertainty, and human behaviour shape autonomous decision-making and robotic performance. Our goal is to develop transferable methods for safe, reliable, and adaptable autonomy across robotic platforms.</p>
     <nav class="imrl-research-links" aria-label="Research page sections">
       <a class="imrl-btn-outline" href="#research-themes">Research Themes</a>

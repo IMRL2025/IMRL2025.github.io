@@ -1,0 +1,42 @@
+# Add new equipment under platforms or computing.
+# Image paths are optional; missing images are hidden automatically.
+# The future section describes prospective capabilities, not confirmed deliveries.
+platforms:
+- title: Multi-Robot Experimental Testbed
+  description: A fleet of three electric ground robots for human-led platooning, cooperative autonomy, perception,
+    and motion control.
+  image: /images/facilities/multi-robot-testbed.jpg
+  alt: IMRL's three ground robots used for cooperative autonomy research
+  specifications:
+  - label: Fleet
+    value: 1 human-operated leader + 2 autonomous followers
+  - label: Mobility
+    value: Electric four-wheel-drive platforms
+  - label: Onboard computing
+    value: NVIDIA Jetson Orin NX (16 GB)
+  - label: Sensors
+    value: 3D LiDAR, stereo camera, IMU and wheel encoders
+  - label: Software
+    value: ROS 2 Humble and Autoware Universe
+computing:
+- title: Edge Computing
+  description: Onboard AI inference, perception, planning and robotic control.
+  image: /images/facilities/embedded-computing.jpg
+  alt: Embedded computing and control hardware
+  items:
+  - NVIDIA Jetson Orin NX (16 GB) on each ground robot
+  - Embedded control and CAN-based communication
+- title: AI Computing & Simulation
+  description: Software environments for AI development, system modelling and virtual testing.
+  image: /images/facilities/computing-simulation.jpg
+  alt: IMRL computing and simulation environment
+  items:
+  - Python and machine learning workflows
+  - ROS 2 Humble, Autoware Universe, CARLA and Gazebo
+  - MATLAB/Simulink for modelling and control
+future:
+  description: 'Our research infrastructure continues to grow. We are exploring further capabilities in:'
+  items:
+  - Robotic manipulation platforms
+  - Advanced GPU computing infrastructure
+  - Heterogeneous air–ground and marine robotic platforms

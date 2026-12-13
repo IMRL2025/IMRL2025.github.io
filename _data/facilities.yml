@@ -26,7 +26,8 @@ computing:
 future:
   description: "Our research infrastructure continues to expand, with the following equipment currently being procured:"
   items:
-    - "AgileX PiPER H Robotic Arm"
-    - "NVIDIA RTX PRO 6000 Blackwell"
+    - "AgileX PiPER NERO Robotic Arm"
+    - "NVIDIA Blackwell RTX PRO 6000 Max-Q Edition 96GB"
+    - "NVIDIA Jetson AGX Thor 128GB"
     - "Electric Tracked Vehicle Platform"
     - "MOZA R5 Pro Truck Driving Simulator"
